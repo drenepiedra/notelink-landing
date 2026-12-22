@@ -1,30 +1,47 @@
 /**
- * Theme switching (light / dark) and system preference syncing.
+ * Theme switching. The page wears the same four themes as the app; the header
+ * button jumps between light and dark, the swatches pick one directly.
  */
 
 import { onLangChange, t } from "./i18n.js";
 
-const META_COLORS = {
-  light: "#FBFBF9",
-  dark: "#14161A",
-};
+const THEMES = ["lila", "noche", "ambar", "clasico"];
+const DARK = "noche";
 
 function currentTheme() {
-  return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+  const theme = document.documentElement.getAttribute("data-theme");
+  return THEMES.includes(theme) ? theme : THEMES[0];
 }
 
-function updateLabel() {
+function storedTheme() {
+  try {
+    return localStorage.getItem("theme");
+  } catch (error) {
+    return null;
+  }
+}
+
+function sync() {
+  const theme = currentTheme();
+
   const button = document.querySelector("[data-theme-btn]");
-  if (!button) return;
+  if (button) button.setAttribute("aria-label", t(theme === DARK ? "themeL" : "themeD"));
 
-  button.setAttribute("aria-label", t(currentTheme() === "dark" ? "themeL" : "themeD"));
-}
-
-export function setTheme(theme, persist) {
-  document.documentElement.setAttribute("data-theme", theme);
+  document.querySelectorAll("[data-set-theme]").forEach((swatch) => {
+    swatch.setAttribute("aria-pressed", String(swatch.dataset.setTheme === theme));
+  });
 
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute("content", META_COLORS[theme]);
+  if (meta) {
+    meta.setAttribute(
+      "content",
+      getComputedStyle(document.documentElement).getPropertyValue("--bg").trim()
+    );
+  }
+}
+
+function setTheme(theme, persist) {
+  document.documentElement.setAttribute("data-theme", theme);
 
   if (persist) {
     try {
@@ -34,36 +51,33 @@ export function setTheme(theme, persist) {
     }
   }
 
-  updateLabel();
+  sync();
 }
 
 export function initTheme() {
-  const button = document.querySelector("[data-theme-btn]");
+  let lastLight = currentTheme() === DARK ? THEMES[0] : currentTheme();
 
-  if (button) {
-    button.addEventListener("click", () => {
-      setTheme(currentTheme() === "dark" ? "light" : "dark", true);
-    });
-  }
+  document.addEventListener("click", (event) => {
+    const swatch = event.target.closest("[data-set-theme]");
+    if (swatch) {
+      const theme = swatch.dataset.setTheme;
+      if (theme !== DARK) lastLight = theme;
+      setTheme(theme, true);
+      return;
+    }
 
-  const media = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+    if (event.target.closest("[data-theme-btn]")) {
+      setTheme(currentTheme() === DARK ? lastLight : DARK, true);
+    }
+  });
 
+  const media = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)");
   if (media && media.addEventListener) {
     media.addEventListener("change", (event) => {
-      let stored = null;
-
-      try {
-        stored = localStorage.getItem("theme");
-      } catch (error) {
-        /* ignore unavailable storage */
-      }
-
-      if (stored !== "light" && stored !== "dark") {
-        setTheme(event.matches ? "dark" : "light", false);
-      }
+      if (!storedTheme()) setTheme(event.matches ? DARK : THEMES[0], false);
     });
   }
 
-  onLangChange(updateLabel);
-  updateLabel();
+  onLangChange(sync);
+  sync();
 }

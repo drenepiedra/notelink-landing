@@ -4,7 +4,7 @@
 
 import { getLang, t } from "./i18n.js";
 
-const PAGE_SIZE = 6;
+const PAGE_SIZE = 4;
 
 let posts = null;
 let showAll = false;
