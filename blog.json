@@ -3,6 +3,19 @@
   "updatedAt": "2026-11-17T00:00:00.000Z",
   "posts": [
     {
+      "sha": "release-1.2.0",
+      "date": "2026-12-21T21:00:00-05:00",
+      "tag": "novedad",
+      "es": {
+        "title": "NoteLink 1.2, ahora también en Windows y Mac",
+        "body": "Los gastos se escriben en texto libre y la app los entiende, los ordena por categoría y los suma en el resumen del mes, con presupuesto. Llegan también el escáner de notas y recibos, el dictado, cuatro temas nuevos y la versión de escritorio."
+      },
+      "en": {
+        "title": "NoteLink 1.2, now on Windows and Mac too",
+        "body": "Write your spending in plain words and the app understands it, sorts it by category and adds it up in the month summary, with a budget. Also new: the note and receipt scanner, dictation, four themes and the desktop version."
+      }
+    },
+    {
       "sha": "e31527c234007f68b212404b60787d859da268d0",
       "date": "2026-11-12T14:27:31-05:00",
       "tag": "ui",

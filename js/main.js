@@ -4,17 +4,14 @@
 
 import { initI18n, onLangChange } from "./i18n.js";
 import { initTheme } from "./theme.js";
-import { initAnimations } from "./animations.js";
+import { initNote } from "./note.js";
+import { initDownloads } from "./downloads.js";
 import { initBlog, renderBlog } from "./blog.js";
 
 initI18n();
 initTheme();
-
-const animations = initAnimations();
-
+initDownloads();
+initNote();
 initBlog();
 
-onLangChange(() => {
-  animations.restart();
-  renderBlog();
-});
+onLangChange(renderBlog);
