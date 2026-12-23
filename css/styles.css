@@ -576,7 +576,18 @@ svg {
 }
 
 .line.is-income output {
+  margin-left: 12px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--income) 15%, transparent);
   color: var(--income);
+}
+
+.line.is-goal {
+  --start: 52px;
+  --width: calc(100% - 72px);
+  background: linear-gradient(var(--accent), var(--accent)) var(--start) 100% / calc(var(--width) * var(--goal)) 2px no-repeat,
+    linear-gradient(var(--line), var(--line)) var(--start) 100% / var(--width) 2px no-repeat;
 }
 
 .line.is-comment input {
@@ -762,6 +773,10 @@ svg {
   font-size: 15px;
 }
 
+.dl-meta b {
+  color: var(--text);
+}
+
 .dl-meta .m {
   font-size: 14px;
 }
@@ -942,12 +957,88 @@ details[open] > summary::after {
   color: var(--soft-text);
 }
 
+/* New in Android */
+.home {
+  display: grid;
+  gap: 20px;
+  padding: clamp(24px, 5vw, 48px);
+  border-radius: 16px;
+  background: var(--soft);
+}
+
+.widget {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 16px 16px 22px;
+  border-radius: 24px;
+  background: var(--bg);
+  box-shadow: 0 14px 28px -16px rgb(30 30 46 / 0.4);
+}
+
+.split .widget p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.split .widget .widget-amount {
+  color: var(--text);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: -0.03em;
+}
+
+.widget-add {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.goal {
+  padding: 18px 22px;
+  border-radius: 16px;
+  background: var(--bg);
+  font-size: 15px;
+}
+
+.split .goal p {
+  margin: 0;
+}
+
+.goal-bar {
+  height: 6px;
+  margin: 10px 0 8px;
+  border-radius: 3px;
+  background: linear-gradient(var(--accent), var(--accent)) 0 0 / 40% 100% no-repeat var(--line);
+}
+
+.goal small {
+  color: var(--muted);
+}
+
 /* The rest of the app */
 .more {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 0 88px;
   margin-top: 28px;
+}
+
+.more-title {
+  margin-top: 56px;
+  font-size: 24px;
+  letter-spacing: -0.02em;
+}
+
+.more-title + .more {
+  margin-top: 8px;
 }
 
 .more > div {
@@ -1274,6 +1365,11 @@ details[open] > summary::after {
   .line::before {
     width: 38px;
     padding-right: 12px;
+  }
+
+  .line.is-goal {
+    --start: 38px;
+    --width: calc(100% - 52px);
   }
 
   .status {
