@@ -67,7 +67,11 @@ function calculate() {
     const text = input.value.trim();
     const isWhatIf = text.startsWith("?");
 
-    row.lastElementChild.textContent = line.value ? (line.income ? "+" : "") + line.value : "";
+    row.lastElementChild.textContent = line.goal
+      ? t("goalOf").replace("{saved}", line.goal.saved).replace("{target}", line.goal.target)
+      : line.value ? (line.income ? "+" : "") + line.value : "";
+    row.classList.toggle("is-goal", !!line.goal);
+    row.style.setProperty("--goal", line.goal ? line.goal.ratio : 0);
     row.classList.toggle("is-income", line.income);
     row.classList.toggle("is-total", line.total);
     row.classList.toggle("is-comment", text.startsWith("//"));

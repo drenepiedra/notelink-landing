@@ -3,6 +3,19 @@
   "updatedAt": "2026-11-17T00:00:00.000Z",
   "posts": [
     {
+      "sha": "release-1.4.0",
+      "date": "2026-12-23T18:30:00-05:00",
+      "tag": "novedad",
+      "es": {
+        "title": "NoteLink 1.4 para Android: widget y metas de ahorro",
+        "body": "Anota un gasto desde la pantalla de inicio, escribe metas como «meta viaje 500» y recibe un recordatorio diario. Las categorías aprenden de tus correcciones, la moneda sigue a tu país y se añade el peso cubano. Además, la introducción es nueva: se aprende escribiendo tu primer gasto."
+      },
+      "en": {
+        "title": "NoteLink 1.4 for Android: widget and savings goals",
+        "body": "Add an expense from the home screen, write goals like “goal trip 500” and get a daily reminder. Categories learn from your corrections, the currency follows your country and the Cuban peso has been added. The introduction is new too: you learn by writing your first expense."
+      }
+    },
+    {
       "sha": "release-1.2.0",
       "date": "2026-12-21T21:00:00-05:00",
       "tag": "novedad",

@@ -25,7 +25,7 @@ const TRANSLATIONS = {
     h1a: "Write your spending",
     h1b: "the way you say it.",
     sub: "NoteLink is a notepad that understands every line and does the math for you. Free, with no account, and your notes stay on your device.",
-    dl_any: "Download NoteLink 1.2",
+    dl_any: "Download NoteLink",
     dl_android: "Download for Android",
     dl_windows: "Download for Windows",
     dl_mac: "Download for Mac",
@@ -53,11 +53,14 @@ const TRANSLATIONS = {
     ex1: "coffee 3.20 x 8",
     ex2: "spent twenty on gas",
     ex3: "pharmacy 15 + 7",
-    ex4: "? shoes 60",
+    ex4: "goal trip 500",
+    ex5: "savings trip 50",
 
     /* Downloads */
-    d_title: "Download NoteLink 1.2",
-    d_sub: "The full app on all three, free and without limits.",
+    d_title: "Download NoteLink",
+    d_sub: "Free and without limits. Android already has version 1.4; Windows and Mac are on 1.2.",
+    goalOf: "{saved} of {target}",
+    d_version: "Version",
     d_yours: "Your device",
     d_get: "Download",
     d_how: "How to install it",
@@ -107,6 +110,24 @@ const TRANSLATIONS = {
     c_v4: "$2.00",
     c_v5: "$21.70",
 
+    /* New in Android */
+    w_title: "On Android, write it down without opening the app",
+    w_text: "The new widget shows what you have spent today and this month, and its button opens a line to add an expense right from the home screen.",
+    w_today: "Spent today",
+    w_amount: "$20.50",
+    w_month: "This month $121.40",
+    w_goal: "goal trip 500",
+    w_goal_p: "$200.00 saved · $300.00 to go",
+    w_new: "Also new in version 1.4 for Android",
+    w1: "Savings goals",
+    w1_t: "Write “goal trip 500” and then “savings trip 50” in any note. The bar under the goal fills up on its own.",
+    w2: "Daily reminder",
+    w2_t: "One notification a day, at the time you choose, so you don't forget to write down your expenses.",
+    w3: "Categories that learn",
+    w3_t: "Correct a category once and NoteLink remembers it for next time. You can review and delete what it has learned.",
+    w4: "Your country's currency",
+    w4_t: "The automatic currency now follows your country, each one appears with its flag, and the Cuban peso has been added.",
+
     /* More */
     x_title: "And what surrounds your spending",
     x_clip: "Clipboard",
@@ -133,7 +154,7 @@ const TRANSLATIONS = {
     /* FAQ */
     faq: "Frequently asked questions",
     q1: "Is it really free?",
-    a1: "Yes. Version 1.2 has no plans, purchases or limits on lines, notes or links.",
+    a1: "Yes. NoteLink has no plans, purchases or limits on lines, notes or links.",
     q2: "Do my notes sync between my phone and my computer?",
     a2: "No. Each device keeps its own notes. You can move them with a backup: export it from the menu on one device and import it on the other.",
     q3: "Why do Windows and Mac show a warning when I open it?",
@@ -142,6 +163,11 @@ const TRANSLATIONS = {
     a4: "However you like, as long as there is an amount: “lunch 12.50”, “movies 2x10”, “dinner 60 / 3”, “yesterday taxi 8”. If a line can't be read, the app marks it with a “?” and shows you examples.",
     q5: "Is there a version for iPhone?",
     a5: "Not yet. For now NoteLink is available for Android, Windows and Mac.",
+
+    q6: "I already have version 1.2 on Android. Will I lose my notes?",
+    a6: "No. If you downloaded it from this page, install 1.4 over it and your notes stay where they are. Saving a backup first never hurts.",
+    q7: "Do Windows and Mac have the same features as Android?",
+    a7: "Not all of them. They are on version 1.2, so they don't have savings goals, the daily reminder or the other 1.4 features yet. The widget is for Android only.",
 
     /* Blog */
     blogh: "What's new",
@@ -178,7 +204,7 @@ const TRANSLATIONS = {
     h1a: "Escribe tus gastos",
     h1b: "como los dices.",
     sub: "NoteLink es un bloc de notas que entiende cada línea y hace las cuentas por ti. Es gratis, no pide cuenta y tus notas se quedan en tu dispositivo.",
-    dl_any: "Descargar NoteLink 1.2",
+    dl_any: "Descargar NoteLink",
     dl_android: "Descargar para Android",
     dl_windows: "Descargar para Windows",
     dl_mac: "Descargar para Mac",
@@ -206,11 +232,14 @@ const TRANSLATIONS = {
     ex1: "café 3,20 x 8",
     ex2: "gasté veinte en gasolina",
     ex3: "farmacia 15 + 7",
-    ex4: "? zapatillas 60",
+    ex4: "meta viaje 500",
+    ex5: "ahorro viaje 50",
 
     /* Downloads */
-    d_title: "Descarga NoteLink 1.2",
-    d_sub: "La app completa en los tres sistemas, gratis y sin límites.",
+    d_title: "Descarga NoteLink",
+    d_sub: "Gratis y sin límites. Android ya tiene la versión 1.4; Windows y Mac están en la 1.2.",
+    goalOf: "{saved} de {target}",
+    d_version: "Versión",
     d_yours: "Tu dispositivo",
     d_get: "Descargar",
     d_how: "Cómo instalarla",
@@ -260,6 +289,24 @@ const TRANSLATIONS = {
     c_v4: "$2,00",
     c_v5: "$21,70",
 
+    /* New in Android */
+    w_title: "En Android, anota sin abrir la app",
+    w_text: "El nuevo widget muestra lo que has gastado hoy y en el mes, y su botón abre una línea para anotar un gasto desde la pantalla de inicio.",
+    w_today: "Gastado hoy",
+    w_amount: "$20,50",
+    w_month: "Este mes $121,40",
+    w_goal: "meta viaje 500",
+    w_goal_p: "$200,00 ahorrados · faltan $300,00",
+    w_new: "También nuevo en la versión 1.4 para Android",
+    w1: "Metas de ahorro",
+    w1_t: "Escribe «meta viaje 500» y luego «ahorro viaje 50» en cualquier nota. La barra de la meta se llena sola.",
+    w2: "Recordatorio diario",
+    w2_t: "Un aviso al día, a la hora que elijas, para que no se te olvide anotar los gastos.",
+    w3: "Categorías que aprenden",
+    w3_t: "Corrige una categoría una vez y NoteLink la recordará. Puedes revisar y borrar lo aprendido.",
+    w4: "La moneda de tu país",
+    w4_t: "La moneda automática ahora sigue a tu país, cada una aparece con su bandera y se añade el peso cubano.",
+
     /* More */
     x_title: "Y lo que rodea a tus gastos",
     x_clip: "Portapapeles",
@@ -286,7 +333,7 @@ const TRANSLATIONS = {
     /* FAQ */
     faq: "Preguntas frecuentes",
     q1: "¿De verdad es gratis?",
-    a1: "Sí. La versión 1.2 no tiene planes, compras ni límites de líneas, notas o enlaces.",
+    a1: "Sí. NoteLink no tiene planes, compras ni límites de líneas, notas o enlaces.",
     q2: "¿Se sincronizan las notas entre el teléfono y la computadora?",
     a2: "No. Cada dispositivo guarda sus propias notas. Puedes pasarlas con una copia de seguridad: expórtala desde el menú en un dispositivo e impórtala en el otro.",
     q3: "¿Por qué Windows y Mac muestran un aviso al abrirla?",
@@ -295,6 +342,11 @@ const TRANSLATIONS = {
     a4: "Como quieras, mientras haya un monto: «almuerzo 12,50», «cine 2x10», «cena 60 entre 3», «ayer taxi 8». Si una línea no se puede leer, la app la marca con un «?» y te muestra ejemplos.",
     q5: "¿Hay versión para iPhone?",
     a5: "Todavía no. Por ahora NoteLink está disponible para Android, Windows y Mac.",
+
+    q6: "Ya tengo la 1.2 en Android. ¿Pierdo mis notas?",
+    a6: "No. Si la descargaste de esta página, instala la 1.4 encima y tus notas seguirán en su sitio. Aun así, nunca está de más guardar antes una copia de seguridad.",
+    q7: "¿Windows y Mac tienen las mismas funciones que Android?",
+    a7: "No todas. Están en la versión 1.2, así que todavía no tienen las metas de ahorro, el recordatorio diario ni lo demás de la 1.4. El widget es solo para Android.",
 
     /* Blog */
     blogh: "Novedades",
