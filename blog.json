@@ -3,6 +3,19 @@
   "updatedAt": "2026-11-17T00:00:00.000Z",
   "posts": [
     {
+      "sha": "release-1.4.0-desktop",
+      "date": "2026-12-23T20:00:00-05:00",
+      "tag": "novedad",
+      "es": {
+        "title": "NoteLink 1.4 llega a Windows y Mac",
+        "body": "Las tres versiones van ya a la par: metas de ahorro, categorías que aprenden, la moneda de tu país y la nueva introducción. Además, desde ahora la app de escritorio te avisa cuando hay una versión nueva y tú decides si actualizas."
+      },
+      "en": {
+        "title": "NoteLink 1.4 comes to Windows and Mac",
+        "body": "All three versions are now in step: savings goals, categories that learn, your country's currency and the new introduction. From now on, the desktop app also tells you when there is a new version, and you decide whether to update."
+      }
+    },
+    {
       "sha": "release-1.4.0",
       "date": "2026-12-23T18:30:00-05:00",
       "tag": "novedad",

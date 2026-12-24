@@ -1,0 +1,29 @@
+{
+  "version": "1.4.0",
+  "notes": {
+    "es": "Metas de ahorro, categorías que aprenden de tus correcciones, la moneda de tu país y una introducción nueva.",
+    "en": "Savings goals, categories that learn from your corrections, your country's currency and a new introduction."
+  },
+  "files": {
+    "android": {
+      "path": "downloads/NoteLink-1.4.0.apk",
+      "size": 95813020,
+      "sha256": "662c033d4bac83666bddb4548ff3393f0516b01ddfdb73d8667802c748228aba"
+    },
+    "windows": {
+      "path": "downloads/NoteLink-1.4.0-windows.exe",
+      "size": 12189107,
+      "sha256": "12563787a7a96ad232eb11eaf0be12a3a0c80589bd20c92916f2201435188cf3"
+    },
+    "windowsZip": {
+      "path": "downloads/NoteLink-1.4.0-windows.zip",
+      "size": 11674727,
+      "sha256": "6988849fe308ddc6cced4caa884487cd5116a07a2df164f6f829e1f74f561799"
+    },
+    "mac": {
+      "path": "downloads/NoteLink-1.4.0-mac.dmg",
+      "size": 24895351,
+      "sha256": "902241c8e99a4b5c5fb0aed97d4ba12959d0f93ec869bc071959a6d0269862da"
+    }
+  }
+}
