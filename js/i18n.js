@@ -58,7 +58,7 @@ const TRANSLATIONS = {
 
     /* Downloads */
     d_title: "Download NoteLink",
-    d_sub: "Free and without limits. Android already has version 1.4; Windows and Mac are on 1.2.",
+    d_sub: "Free and without limits. The same version for Android, Windows and Mac.",
     goalOf: "{saved} of {target}",
     d_version: "Version",
     d_yours: "Your device",
@@ -118,7 +118,7 @@ const TRANSLATIONS = {
     w_month: "This month $121.40",
     w_goal: "goal trip 500",
     w_goal_p: "$200.00 saved · $300.00 to go",
-    w_new: "Also new in version 1.4 for Android",
+    w_new: "Also new in version 1.4",
     w1: "Savings goals",
     w1_t: "Write “goal trip 500” and then “savings trip 50” in any note. The bar under the goal fills up on its own.",
     w2: "Daily reminder",
@@ -167,7 +167,9 @@ const TRANSLATIONS = {
     q6: "I already have version 1.2 on Android. Will I lose my notes?",
     a6: "No. If you downloaded it from this page, install 1.4 over it and your notes stay where they are. Saving a backup first never hurts.",
     q7: "Do Windows and Mac have the same features as Android?",
-    a7: "Not all of them. They are on version 1.2, so they don't have savings goals, the daily reminder or the other 1.4 features yet. The widget is for Android only.",
+    a7: "Almost all of them, and always on the same version. The widget is for Android only, and the daily reminder is on Android and Mac.",
+    q8: "How do I find out about new versions?",
+    a8: "On Windows and Mac, the app tells you when you open it and you decide whether to update. If you are still on 1.2, install this version by hand once, because that one doesn't tell you yet. On Android, download the new version here and install it over the old one.",
 
     /* Blog */
     blogh: "What's new",
@@ -237,7 +239,7 @@ const TRANSLATIONS = {
 
     /* Downloads */
     d_title: "Descarga NoteLink",
-    d_sub: "Gratis y sin límites. Android ya tiene la versión 1.4; Windows y Mac están en la 1.2.",
+    d_sub: "Gratis y sin límites. La misma versión para Android, Windows y Mac.",
     goalOf: "{saved} de {target}",
     d_version: "Versión",
     d_yours: "Tu dispositivo",
@@ -297,7 +299,7 @@ const TRANSLATIONS = {
     w_month: "Este mes $121,40",
     w_goal: "meta viaje 500",
     w_goal_p: "$200,00 ahorrados · faltan $300,00",
-    w_new: "También nuevo en la versión 1.4 para Android",
+    w_new: "También nuevo en la versión 1.4",
     w1: "Metas de ahorro",
     w1_t: "Escribe «meta viaje 500» y luego «ahorro viaje 50» en cualquier nota. La barra de la meta se llena sola.",
     w2: "Recordatorio diario",
@@ -346,7 +348,9 @@ const TRANSLATIONS = {
     q6: "Ya tengo la 1.2 en Android. ¿Pierdo mis notas?",
     a6: "No. Si la descargaste de esta página, instala la 1.4 encima y tus notas seguirán en su sitio. Aun así, nunca está de más guardar antes una copia de seguridad.",
     q7: "¿Windows y Mac tienen las mismas funciones que Android?",
-    a7: "No todas. Están en la versión 1.2, así que todavía no tienen las metas de ahorro, el recordatorio diario ni lo demás de la 1.4. El widget es solo para Android.",
+    a7: "Casi todas, y siempre en la misma versión. El widget es solo para Android, y el recordatorio diario está en Android y Mac.",
+    q8: "¿Cómo me entero de las versiones nuevas?",
+    a8: "En Windows y Mac, la app te avisa al abrirla y tú decides si actualizas. Si todavía tienes la 1.2, instala esta versión a mano una vez, porque aquella aún no avisa. En Android, descarga aquí la versión nueva e instálala encima.",
 
     /* Blog */
     blogh: "Novedades",
