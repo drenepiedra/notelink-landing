@@ -1,29 +1,29 @@
 {
-  "version": "1.4.1",
+  "version": "1.5.0",
   "notes": {
-    "es": "Arreglo para teléfonos: «Exportar CSV», en el resumen del mes, ya no queda tapado por la barra de gestos. En el ordenador no cambia nada más.",
-    "en": "A fix for phones: “Export CSV”, in the month summary, is no longer covered by the gesture bar. Nothing else changes on the computer."
+    "es": "El historial es ahora una línea de tiempo: todas tus notas por fecha, y las eliminadas en su sitio, listas para restaurar.",
+    "en": "History is now a timeline: all your notes by date, with deleted ones kept in place, ready to restore."
   },
   "files": {
     "android": {
-      "path": "downloads/NoteLink-1.4.1.apk",
-      "size": 95829404,
-      "sha256": "c2653acaee1ebb94a1fcf9595f04c04166236f7ae3aa7fb71705d983dc1a1297"
+      "path": "downloads/NoteLink-1.5.0.apk",
+      "size": 95829456,
+      "sha256": "1b96ff24d7e96e3f13aafcf44d72d08fbd862643bbd9bdb7525366cc46bbe4af"
     },
     "windows": {
-      "path": "downloads/NoteLink-1.4.1-windows.exe",
-      "size": 12188107,
-      "sha256": "999319ef8184d11deb5ad12dfd6f78996ccbcafb3f45796406c49ab2551c24d1"
+      "path": "downloads/NoteLink-1.5.0-windows.exe",
+      "size": 12193280,
+      "sha256": "081bfb1557bab9fca6df8caf7b2fce74b7d6d7c3c5b7d0a826e400e003faea4b"
     },
     "windowsZip": {
-      "path": "downloads/NoteLink-1.4.1-windows.zip",
-      "size": 11673578,
-      "sha256": "7d7d265a36f34134936bd132bf22963a629cdad405886e98485cb6e0d5803da7"
+      "path": "downloads/NoteLink-1.5.0-windows.zip",
+      "size": 11678921,
+      "sha256": "ee388bffe12d40c75a668595c129013d1c4d119eca6dc03dbddb12feee1e22b6"
     },
     "mac": {
-      "path": "downloads/NoteLink-1.4.1-mac.dmg",
-      "size": 24895615,
-      "sha256": "0d320709daad04e62073de5231027a7c15238026f9db2437c4302d3d0af12da9"
+      "path": "downloads/NoteLink-1.5.0-mac.dmg",
+      "size": 24905705,
+      "sha256": "9c1bec245cff9f55e63f12196ba8e51ac0880c328785e37f57340862b7e04674"
     }
   }
 }
