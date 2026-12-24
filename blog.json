@@ -3,6 +3,19 @@
   "updatedAt": "2026-11-17T00:00:00.000Z",
   "posts": [
     {
+      "sha": "release-1.5.0",
+      "date": "2026-12-24T11:40:00-05:00",
+      "tag": "novedad",
+      "es": {
+        "title": "NoteLink 1.5: tu historial, en una línea de tiempo",
+        "body": "El historial reúne todas tus notas en una sola línea, ordenadas por fecha y con su total. Las que eliminas se quedan en su sitio para que las restaures o las borres para siempre. Sale a la vez para Android, Windows y Mac."
+      },
+      "en": {
+        "title": "NoteLink 1.5: your history, on a timeline",
+        "body": "History brings all your notes together on a single line, in order by date and with their totals. The ones you delete keep their place, so you can restore them or erase them for good. Out for Android, Windows and Mac at once."
+      }
+    },
+    {
       "sha": "release-1.4.1",
       "date": "2026-12-23T20:50:00-05:00",
       "tag": "fix",
