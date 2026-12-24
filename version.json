@@ -1,29 +1,29 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "notes": {
-    "es": "Metas de ahorro, categorías que aprenden de tus correcciones, la moneda de tu país y una introducción nueva.",
-    "en": "Savings goals, categories that learn from your corrections, your country's currency and a new introduction."
+    "es": "Arreglo para teléfonos: «Exportar CSV», en el resumen del mes, ya no queda tapado por la barra de gestos. En el ordenador no cambia nada más.",
+    "en": "A fix for phones: “Export CSV”, in the month summary, is no longer covered by the gesture bar. Nothing else changes on the computer."
   },
   "files": {
     "android": {
-      "path": "downloads/NoteLink-1.4.0.apk",
-      "size": 95813020,
-      "sha256": "662c033d4bac83666bddb4548ff3393f0516b01ddfdb73d8667802c748228aba"
+      "path": "downloads/NoteLink-1.4.1.apk",
+      "size": 95829404,
+      "sha256": "c2653acaee1ebb94a1fcf9595f04c04166236f7ae3aa7fb71705d983dc1a1297"
     },
     "windows": {
-      "path": "downloads/NoteLink-1.4.0-windows.exe",
-      "size": 12189107,
-      "sha256": "12563787a7a96ad232eb11eaf0be12a3a0c80589bd20c92916f2201435188cf3"
+      "path": "downloads/NoteLink-1.4.1-windows.exe",
+      "size": 12188107,
+      "sha256": "999319ef8184d11deb5ad12dfd6f78996ccbcafb3f45796406c49ab2551c24d1"
     },
     "windowsZip": {
-      "path": "downloads/NoteLink-1.4.0-windows.zip",
-      "size": 11674727,
-      "sha256": "6988849fe308ddc6cced4caa884487cd5116a07a2df164f6f829e1f74f561799"
+      "path": "downloads/NoteLink-1.4.1-windows.zip",
+      "size": 11673578,
+      "sha256": "7d7d265a36f34134936bd132bf22963a629cdad405886e98485cb6e0d5803da7"
     },
     "mac": {
-      "path": "downloads/NoteLink-1.4.0-mac.dmg",
-      "size": 24895351,
-      "sha256": "902241c8e99a4b5c5fb0aed97d4ba12959d0f93ec869bc071959a6d0269862da"
+      "path": "downloads/NoteLink-1.4.1-mac.dmg",
+      "size": 24895615,
+      "sha256": "0d320709daad04e62073de5231027a7c15238026f9db2437c4302d3d0af12da9"
     }
   }
 }

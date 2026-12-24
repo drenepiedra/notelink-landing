@@ -3,6 +3,19 @@
   "updatedAt": "2026-11-17T00:00:00.000Z",
   "posts": [
     {
+      "sha": "release-1.4.1",
+      "date": "2026-12-23T20:50:00-05:00",
+      "tag": "fix",
+      "es": {
+        "title": "NoteLink 1.4.1: «Exportar CSV» ya se ve entero",
+        "body": "En los teléfonos con barra de gestos, el botón «Exportar CSV» del resumen del mes quedaba tapado. Ya no, y la lista de categorías aprendidas tampoco. Sale a la vez para Android, Windows y Mac."
+      },
+      "en": {
+        "title": "NoteLink 1.4.1: “Export CSV” is fully visible",
+        "body": "On phones with a gesture bar, the “Export CSV” button in the month summary was covered. Not anymore, and neither is the list of learned categories. Out for Android, Windows and Mac at once."
+      }
+    },
+    {
       "sha": "release-1.4.0-desktop",
       "date": "2026-12-23T20:00:00-05:00",
       "tag": "novedad",
