@@ -20,6 +20,20 @@ const TRANSLATIONS = {
     nav_features: "Features",
     nav_news: "What's new",
     nav_faq: "FAQ",
+    nav_more: "Other products",
+
+    /* Other products page */
+    o_page: "Other products · NoteLink",
+    o_meta: "Other apps and tools from the maker of NoteLink, free to download.",
+    o_sub: "Other things we are making, besides NoteLink.",
+    nn_alt: "NautaNotch: 23:46:56 of internet left, and a notice that Claude has finished",
+    nn_1: "A notch that is always in view on your PC with the Nauta internet time you have left. It warns you at 30, 10, 5 and 1 minutes, and you connect or disconnect from it.",
+    nn_2: "If you use Claude Code, it also tells you whether it is working, has finished or needs you. And when you open the browser, it moves away from the tabs. The program is in Spanish.",
+    nn_how: "How to install it",
+    nn_i1: "Unzip the file into a permanent folder and open NautaNotch.exe.",
+    nn_i2: "Windows may show a warning, because the program is new and has no digital signature.",
+    nn_i3: "To open it when the PC starts, right-click the notch and choose “Iniciar con Windows”.",
+    nn_note: "This is not an official ETECSA program. Your password is stored encrypted on your PC and is only sent to the Nauta portal.",
 
     /* Hero */
     h1a: "Write your spending",
@@ -212,6 +226,20 @@ const TRANSLATIONS = {
     nav_features: "Funciones",
     nav_news: "Novedades",
     nav_faq: "Preguntas",
+    nav_more: "Otros productos",
+
+    /* Other products page */
+    o_page: "Otros productos · NoteLink",
+    o_meta: "Otras apps y herramientas del creador de NoteLink, para descargar gratis.",
+    o_sub: "Otras cosas que vamos haciendo, además de NoteLink.",
+    nn_alt: "NautaNotch: quedan 23:46:56 de internet, y aviso de que Claude terminó",
+    nn_1: "Un notch siempre a la vista en tu PC con el tiempo que te queda de internet Nauta. Te avisa a los 30, 10, 5 y 1 minutos, y conectas o desconectas desde ahí.",
+    nn_2: "Si usas Claude Code, también te dice si está trabajando, si terminó o si te necesita. Y cuando abres el navegador, se aparta de las pestañas.",
+    nn_how: "Cómo instalarlo",
+    nn_i1: "Descomprime el archivo en una carpeta fija y abre NautaNotch.exe.",
+    nn_i2: "Windows puede mostrar un aviso, porque el programa es nuevo y no tiene firma digital.",
+    nn_i3: "Para que se abra al encender el PC, haz clic derecho en el notch y elige «Iniciar con Windows».",
+    nn_note: "No es un programa oficial de ETECSA. Tu contraseña se guarda cifrada en tu PC y solo se envía al portal de Nauta.",
 
     /* Hero */
     h1a: "Escribe tus gastos",
@@ -472,11 +500,15 @@ export function applyTranslations() {
     element.setAttribute("aria-label", t(element.getAttribute("data-t-label")));
   });
 
+  document.querySelectorAll("[data-t-alt]").forEach((element) => {
+    element.setAttribute("alt", t(element.getAttribute("data-t-alt")));
+  });
+
   document.documentElement.lang = lang;
-  document.title = t("title");
+  document.title = t(document.body.dataset.title || "title");
 
   const meta = document.querySelector('meta[name="description"]');
-  if (meta) meta.setAttribute("content", t("meta"));
+  if (meta) meta.setAttribute("content", t(document.body.dataset.meta || "meta"));
 
   const langGroup = document.querySelector(".lang");
   if (langGroup) langGroup.setAttribute("aria-label", t("langLabel"));
