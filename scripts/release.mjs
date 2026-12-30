@@ -6,6 +6,7 @@
  *
  *   node scripts/release.mjs 1.5.0 \
  *     --apk NoteLink-1.5.0.apk \
+ *     --apk-old NoteLink-1.5.0-android-32bits.apk \
  *     --windows NoteLink-1.5.0-windows.exe \
  *     --mac NoteLink-1.5.0-mac.dmg \
  *     --es "Qué trae, en una o dos frases." --en "What is new, in a sentence or two."
@@ -21,7 +22,7 @@ import { check, describe, FILES, root, shortVersion, sizeLabel } from "./check-r
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
-  options: Object.fromEntries(["apk", "windows", "mac", "es", "en"].map((name) => [name, { type: "string" }])),
+  options: Object.fromEntries(["apk", "apk-old", "windows", "mac", "es", "en"].map((name) => [name, { type: "string" }])),
 });
 const version = positionals[0];
 
@@ -31,11 +32,11 @@ function fail(message) {
 }
 
 if (!/^\d+\.\d+\.\d+$/.test(version || "")) fail("Missing version, such as 1.5.0");
-for (const name of ["apk", "windows", "mac", "es", "en"]) {
+for (const name of ["apk", "apk-old", "windows", "mac", "es", "en"]) {
   if (!values[name]) fail(`Missing --${name}: the three systems are always published together`);
 }
 
-const sources = { android: values.apk, windows: values.windows, mac: values.mac };
+const sources = { android: values.apk, androidOld: values["apk-old"], windows: values.windows, mac: values.mac };
 for (const [system, source] of Object.entries(sources)) {
   if (!existsSync(source)) fail(`${source} does not exist`);
   const expected = FILES[system](version);
@@ -71,6 +72,12 @@ for (const system of Object.keys(sources)) {
     card
       .replace(/(data-t="d_version">[^<]*<\/span>) [\d.]+/, `$1 ${shortVersion(version)}`)
       .replace(/(<span class="m">\.\w+ · )\d+ MB/, `$1${sizeLabel(files[system].size)}`)
+  );
+}
+for (const key of ["android", "androidOld"]) {
+  html = html.replace(
+    new RegExp(`(value="${files[key].path}" data-size=")[^"]*`),
+    (_, start) => start + sizeLabel(files[key].size)
   );
 }
 writeFileSync(page, html);

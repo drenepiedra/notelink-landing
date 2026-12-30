@@ -828,6 +828,58 @@ details[open] > summary::after {
   font-weight: 700;
 }
 
+.dl-arch {
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+.dl-arch label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.dl-arch-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+}
+
+.dl-arch select {
+  flex: 1 1 170px;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 34px 0 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23888' stroke-width='2'%3E%3Cpath d='M1 1.500l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 12px center;
+  color: var(--text);
+  font: inherit;
+  font-size: 16px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.dl-best {
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: var(--soft);
+  color: var(--soft-text);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.dl-best[hidden] {
+  display: none;
+}
+
+.dl-arch p {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
 /* Month summary */
 .summary {
   min-height: 420px;

@@ -13,6 +13,7 @@ export const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
 export const FILES = {
   android: (version) => `NoteLink-${version}.apk`,
+  androidOld: (version) => `NoteLink-${version}-android-32bits.apk`,
   windows: (version) => `NoteLink-${version}-windows.exe`,
   windowsZip: (version) => `NoteLink-${version}-windows.zip`,
   mac: (version) => `NoteLink-${version}-mac.dmg`,
@@ -43,7 +44,14 @@ export function check() {
     for (const field of ["path", "size", "sha256"]) {
       if (files[key]?.[field] !== real[field]) problems.push(`version.json: wrong ${field} for ${key}`);
     }
-    if (!html.includes(`href="${real.path}"`)) problems.push(`index.html does not link to ${real.path}`);
+    if (![`href="${real.path}"`, `value="${real.path}"`].some((link) => html.includes(link))) problems.push(`index.html does not link to ${real.path}`);
+  }
+
+  for (const key of ["android", "androidOld"]) {
+    if (!files[key]) continue;
+    if (!html.includes(`value="${files[key].path}" data-size="${sizeLabel(files[key].size)}"`)) {
+      problems.push(`index.html: the phone selector is wrong for ${key}`);
+    }
   }
 
   const expected = Object.values(FILES).map((name) => name(version));

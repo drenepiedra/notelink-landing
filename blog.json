@@ -3,6 +3,19 @@
   "updatedAt": "2026-11-17T00:00:00.000Z",
   "posts": [
     {
+      "sha": "release-1.6.0",
+      "date": "2026-12-30T13:00:00-05:00",
+      "tag": "novedad",
+      "es": {
+        "title": "NoteLink 1.6: dicta tus gastos sin internet",
+        "body": "Di «almuerzo doce mil» y la línea queda escrita. Tu voz se transcribe en tu propio dispositivo con TinyASR: el audio no se envía a nadie. Además, la descarga para Android pesa mucho menos y puedes elegir la de tu móvil. Sale a la vez para Android, Windows y Mac."
+      },
+      "en": {
+        "title": "NoteLink 1.6: dictate your spending without internet",
+        "body": "Say “lunch twelve thousand” and the line is written. Your voice is transcribed on your own device with TinyASR: the audio is never sent to anyone. The Android download is also much smaller, and you can pick the one for your phone. Out for Android, Windows and Mac at once."
+      }
+    },
+    {
       "sha": "release-1.5.0",
       "date": "2026-12-24T11:40:00-05:00",
       "tag": "novedad",
