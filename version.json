@@ -6,9 +6,14 @@
   },
   "files": {
     "android": {
-      "path": "downloads/NoteLink-1.5.0.apk",
-      "size": 95829456,
-      "sha256": "1b96ff24d7e96e3f13aafcf44d72d08fbd862643bbd9bdb7525366cc46bbe4af"
+      "path": "downloads/NoteLink-1.6.0.apk",
+      "size": 37341841,
+      "sha256": "ead63d86aefe4017981f95b7233e13faf52407ce8aa1e76e8318184656c70fec"
+    },
+    "androidOld": {
+      "path": "downloads/NoteLink-1.6.0-android-32bits.apk",
+      "size": 30639365,
+      "sha256": "40f7b0a799eedead7479d5a4acb338efe2813a308e7b196ba9f35a073d195c78"
     },
     "windows": {
       "path": "downloads/NoteLink-1.5.0-windows.exe",
@@ -25,5 +30,6 @@
       "size": 24905705,
       "sha256": "9c1bec245cff9f55e63f12196ba8e51ac0880c328785e37f57340862b7e04674"
     }
-  }
+  },
+  "androidVersion": "1.6.0"
 }

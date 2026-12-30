@@ -72,7 +72,7 @@ const TRANSLATIONS = {
 
     /* Downloads */
     d_title: "Download NoteLink",
-    d_sub: "Free and without limits. The same version for Android, Windows and Mac.",
+    d_sub: "Free and without limits, for Android, Windows and Mac.",
     goalOf: "{saved} of {target}",
     d_version: "Version",
     d_yours: "Your device",
@@ -141,7 +141,7 @@ const TRANSLATIONS = {
     w_goal_p: "$200.00 saved · $300.00 to go",
     w_new: "New in versions 1.6, 1.5 and 1.4",
     w6: "Dictation without internet",
-    w6_t: "Say “lunch twelve thousand” and it is written down. Your voice is transcribed on your device, on Android, Windows and Mac, and the audio is never sent to anyone.",
+    w6_t: "Say “lunch twelve thousand” and it is written down. Your voice is transcribed on your phone and the audio is never sent to anyone. Out now on Android, coming soon to Windows and Mac.",
     w0: "History as a timeline",
     w0_t: "All your notes in order by date. The ones you delete keep their place, and one tap restores them.",
     w1: "Savings goals",
@@ -190,9 +190,9 @@ const TRANSLATIONS = {
     a5: "Not yet. For now NoteLink is available for Android, Windows and Mac.",
 
     q6: "I already have version 1.2 on Android. Will I lose my notes?",
-    a6: "No. If you downloaded it from this page, install 1.6 over it and your notes stay where they are. Saving a backup first never hurts.",
+    a6: "No. If you downloaded it from this page, install the new version over it and your notes stay where they are. Saving a backup first never hurts.",
     q7: "Do Windows and Mac have the same features as Android?",
-    a7: "Almost all of them, and always on the same version. The widget is for Android only, and the daily reminder is on Android and Mac.",
+    a7: "Almost all of them. Dictation without internet is only on Android for now. The widget is for Android only, and the daily reminder is on Android and Mac.",
     q8: "How do I find out about new versions?",
     a8: "On Windows and Mac, the app tells you when you open it and you decide whether to update. If you are still on 1.2, install this version by hand once, because that one doesn't tell you yet. On Android, download the new version here and install it over the old one.",
 
@@ -278,7 +278,7 @@ const TRANSLATIONS = {
 
     /* Downloads */
     d_title: "Descarga NoteLink",
-    d_sub: "Gratis y sin límites. La misma versión para Android, Windows y Mac.",
+    d_sub: "Gratis y sin límites, para Android, Windows y Mac.",
     goalOf: "{saved} de {target}",
     d_version: "Versión",
     d_yours: "Tu dispositivo",
@@ -347,7 +347,7 @@ const TRANSLATIONS = {
     w_goal_p: "$200,00 ahorrados · faltan $300,00",
     w_new: "Lo más nuevo de las versiones 1.6, 1.5 y 1.4",
     w6: "Dictado sin internet",
-    w6_t: "Di «almuerzo doce mil» y queda escrito. Tu voz se transcribe en tu dispositivo, en Android, Windows y Mac, y el audio no se envía a nadie.",
+    w6_t: "Di «almuerzo doce mil» y queda escrito. Tu voz se transcribe en tu móvil y el audio no se envía a nadie. Ya está en Android y pronto llegará a Windows y Mac.",
     w0: "Historial en línea de tiempo",
     w0_t: "Todas tus notas ordenadas por fecha. Las que eliminas se quedan en su sitio y las restauras con un toque.",
     w1: "Metas de ahorro",
@@ -396,9 +396,9 @@ const TRANSLATIONS = {
     a5: "Todavía no. Por ahora NoteLink está disponible para Android, Windows y Mac.",
 
     q6: "Ya tengo la 1.2 en Android. ¿Pierdo mis notas?",
-    a6: "No. Si la descargaste de esta página, instala la 1.6 encima y tus notas seguirán en su sitio. Aun así, nunca está de más guardar antes una copia de seguridad.",
+    a6: "No. Si la descargaste de esta página, instala la versión nueva encima y tus notas seguirán en su sitio. Aun así, nunca está de más guardar antes una copia de seguridad.",
     q7: "¿Windows y Mac tienen las mismas funciones que Android?",
-    a7: "Casi todas, y siempre en la misma versión. El widget es solo para Android, y el recordatorio diario está en Android y Mac.",
+    a7: "Casi todas. El dictado sin internet está por ahora solo en Android. El widget es solo para Android, y el recordatorio diario está en Android y Mac.",
     q8: "¿Cómo me entero de las versiones nuevas?",
     a8: "En Windows y Mac, la app te avisa al abrirla y tú decides si actualizas. Si todavía tienes la 1.2, instala esta versión a mano una vez, porque aquella aún no avisa. En Android, descarga aquí la versión nueva e instálala encima.",
 
