@@ -1,8 +1,8 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "notes": {
-    "es": "El historial es ahora una línea de tiempo: todas tus notas por fecha, y las eliminadas en su sitio, listas para restaurar.",
-    "en": "History is now a timeline: all your notes by date, with deleted ones kept in place, ready to restore."
+    "es": "Dictado sin internet: dilo y queda escrito. Tu voz se transcribe en tu equipo y el audio no se envía a nadie.",
+    "en": "Dictation without internet: say it and it is written down. Your voice is transcribed on your computer and the audio is never sent to anyone."
   },
   "files": {
     "android": {
@@ -16,20 +16,19 @@
       "sha256": "40f7b0a799eedead7479d5a4acb338efe2813a308e7b196ba9f35a073d195c78"
     },
     "windows": {
-      "path": "downloads/NoteLink-1.5.0-windows.exe",
-      "size": 12193280,
-      "sha256": "081bfb1557bab9fca6df8caf7b2fce74b7d6d7c3c5b7d0a826e400e003faea4b"
+      "path": "downloads/NoteLink-1.6.0-windows.exe",
+      "size": 12830110,
+      "sha256": "a233e5280db3c1545a9bb33e06cfe62c84bc464f9970486ab41268bea814152c"
     },
     "windowsZip": {
-      "path": "downloads/NoteLink-1.5.0-windows.zip",
-      "size": 11678921,
-      "sha256": "ee388bffe12d40c75a668595c129013d1c4d119eca6dc03dbddb12feee1e22b6"
+      "path": "downloads/NoteLink-1.6.0-windows.zip",
+      "size": 12315839,
+      "sha256": "48a1790f1032a815591e4c6ac9062c39a44a96967105a5056331229200385dea"
     },
     "mac": {
-      "path": "downloads/NoteLink-1.5.0-mac.dmg",
-      "size": 24905705,
-      "sha256": "9c1bec245cff9f55e63f12196ba8e51ac0880c328785e37f57340862b7e04674"
+      "path": "downloads/NoteLink-1.6.0-mac.dmg",
+      "size": 26547331,
+      "sha256": "7d2e150b468106ff83adf4c06199028b364530051a8238f4ee3afd94db3b82d5"
     }
-  },
-  "androidVersion": "1.6.0"
+  }
 }
