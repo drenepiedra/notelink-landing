@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Otros productos · NoteLink</title>
+  <meta name="description" content="Otras apps y herramientas del creador de NoteLink, para descargar gratis.">
+  <meta name="theme-color" content="#EFF1F5">
+  <link rel="canonical" href="https://drenepiedra.github.io/notelink-landing/otros-productos.html">
+  <link rel="icon" type="image/png" sizes="64x64" href="img/icon-64.png">
+  <link rel="apple-touch-icon" href="img/icon-192.png">
+
+  <script src="js/theme-init.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="module">
+    import { initI18n } from "./js/i18n.js";
+    import { initTheme } from "./js/theme.js";
+    initI18n();
+    initTheme();
+  </script>
+</head>
+<body data-title="o_page" data-meta="o_meta">
+
+<header class="header wrap">
+  <a class="brand" href="./"><img src="img/icon-192.png" alt="" width="32" height="32">NoteLink</a>
+  <nav class="nav">
+    <a href="./#descargas" data-t="nav_download">Descargas</a>
+    <a href="./#funciones" data-t="nav_features">Funciones</a>
+    <a href="./#novedades" data-t="nav_news">Novedades</a>
+    <a href="./#preguntas" data-t="nav_faq">Preguntas</a>
+    <a href="otros-productos.html" aria-current="page" data-t="nav_more">Otros productos</a>
+  </nav>
+  <div class="header-actions">
+    <button type="button" class="icon-btn" data-theme-btn aria-label="Cambiar a modo oscuro">
+      <svg class="i-moon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.800A9 9 0 1 1 11.200 3 7 7 0 0 0 21 12.800z"/></svg>
+      <svg class="i-sun" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></svg>
+    </button>
+    <span class="lang" role="group" aria-label="Idioma">
+      <button type="button" data-lang="es" aria-pressed="true">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </span>
+  </div>
+</header>
+
+<main class="wrap products">
+  <h1 data-t="nav_more">Otros productos</h1>
+  <p class="products-sub" data-t="o_sub">Otras cosas que vamos haciendo, además de NoteLink.</p>
+
+  <!-- One <li> per product; add the next ones below. Texts in js/i18n.js. -->
+  <ul class="product-list">
+    <li class="product">
+      <img src="img/nautanotch.webp" width="760" height="760" alt="NautaNotch: quedan 23:46:56 de internet, y aviso de que Claude terminó" data-t-alt="nn_alt">
+      <div class="product-head">
+        <h2>NautaNotch</h2>
+        <p class="product-meta"><span data-t="d_version">Versión</span> 1.8 · Windows · <span class="m">.zip · 0,7 MB</span></p>
+      </div>
+      <div class="product-body">
+        <p data-t="nn_1">Un notch siempre a la vista en tu PC con el tiempo que te queda de internet Nauta. Te avisa a los 30, 10, 5 y 1 minutos, y conectas o desconectas desde ahí.</p>
+        <p data-t="nn_2">Si usas Claude Code, también te dice si está trabajando, si terminó o si te necesita. Y cuando abres el navegador, se aparta de las pestañas.</p>
+        <details>
+          <summary><span data-t="nn_how">Cómo instalarlo</span></summary>
+          <ol>
+            <li data-t="nn_i1">Descomprime el archivo en una carpeta fija y abre NautaNotch.exe.</li>
+            <li data-t="nn_i2">Windows puede mostrar un aviso, porque el programa es nuevo y no tiene firma digital.</li>
+            <li data-t="nn_i3">Para que se abra al encender el PC, haz clic derecho en el notch y elige «Iniciar con Windows».</li>
+          </ol>
+          <p data-t="nn_note">No es un programa oficial de ETECSA. Tu contraseña se guarda cifrada en tu PC y solo se envía al portal de Nauta.</p>
+        </details>
+        <a class="btn btn-main" href="downloads/NautaNotch-1.8-windows.zip" download><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 10.500l5 5 5-5"/><path d="M5 20h14"/></svg><span data-t="d_get">Descargar</span><span class="sr-only"> NautaNotch, Windows</span></a>
+      </div>
+    </li>
+  </ul>
+</main>
+
+<footer class="footer wrap">
+  <span>© 2026 NoteLink</span>
+  <span>
+    <a href="./#descargas" data-t="nav_download">Descargas</a>
+    <a href="docs/privacy-policy.html" data-t="priv">Privacidad</a>
+  </span>
+</footer>
+
+</body>
+</html>

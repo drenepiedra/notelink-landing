@@ -20,6 +20,20 @@ const TRANSLATIONS = {
     nav_features: "Features",
     nav_news: "What's new",
     nav_faq: "FAQ",
+    nav_more: "Other products",
+
+    /* Other products page */
+    o_page: "Other products · NoteLink",
+    o_meta: "Other apps and tools from the maker of NoteLink, free to download.",
+    o_sub: "Other things we are making, besides NoteLink.",
+    nn_alt: "NautaNotch: 23:46:56 of internet left, and a notice that Claude has finished",
+    nn_1: "A notch that is always in view on your PC with the Nauta internet time you have left. It warns you at 30, 10, 5 and 1 minutes, and you connect or disconnect from it.",
+    nn_2: "If you use Claude Code, it also tells you whether it is working, has finished or needs you. And when you open the browser, it moves away from the tabs. The program is in Spanish.",
+    nn_how: "How to install it",
+    nn_i1: "Unzip the file into a permanent folder and open NautaNotch.exe.",
+    nn_i2: "Windows may show a warning, because the program is new and has no digital signature.",
+    nn_i3: "To open it when the PC starts, right-click the notch and choose “Iniciar con Windows”.",
+    nn_note: "This is not an official ETECSA program. Your password is stored encrypted on your PC and is only sent to the Nauta portal.",
 
     /* Hero */
     h1a: "Write your spending",
@@ -58,13 +72,20 @@ const TRANSLATIONS = {
 
     /* Downloads */
     d_title: "Download NoteLink",
-    d_sub: "Free and without limits. The same version for Android, Windows and Mac.",
+    d_sub: "Free and without limits, for Android, Windows and Mac.",
     goalOf: "{saved} of {target}",
     d_version: "Version",
     d_yours: "Your device",
     d_get: "Download",
     d_how: "How to install it",
     d_android_req: "Android 7.0 or later",
+    d_arch: "Type of phone",
+    d_arch_64: "ARM64 (64-bit)",
+    d_arch_32: "32-bit ARM (older)",
+    d_best: "Recommended",
+    d_arch_64_hint: "For almost every phone. If it won't install, choose the 32-bit one.",
+    d_arch_32_hint: "Only for older phones, where the ARM64 one won't install.",
+    d_arch_yours: "This is the right one for this phone.",
     d_android_1: "Open the downloaded file on your phone.",
     d_android_2: "If Android asks, allow your browser to install apps.",
     d_android_3: "If it says the app can't be installed over the one you have, save a backup from the menu, uninstall the old one and import the backup into the new one.",
@@ -118,7 +139,9 @@ const TRANSLATIONS = {
     w_month: "This month $121.40",
     w_goal: "goal trip 500",
     w_goal_p: "$200.00 saved · $300.00 to go",
-    w_new: "New in versions 1.5 and 1.4",
+    w_new: "New in versions 1.6, 1.5 and 1.4",
+    w6: "Dictation without internet",
+    w6_t: "Say “lunch twelve thousand” and it is written down. Your voice is transcribed on your phone and the audio is never sent to anyone. Out now on Android, coming soon to Windows and Mac.",
     w0: "History as a timeline",
     w0_t: "All your notes in order by date. The ones you delete keep their place, and one tap restores them.",
     w1: "Savings goals",
@@ -139,7 +162,7 @@ const TRANSLATIONS = {
     x_debt: "Debts",
     x_debt_t: "Who owes you and who you owe, with the net total. Tick it off when it's settled.",
     x_voice: "Dictation",
-    x_voice_t: "Say “lunch twelve” to your phone and the line is written and added up.",
+    x_voice_t: "Say “lunch twelve” and the line is written and added up, even without internet.",
 
     /* Themes */
     t_title: "Four themes. Try them on this page.",
@@ -167,9 +190,9 @@ const TRANSLATIONS = {
     a5: "Not yet. For now NoteLink is available for Android, Windows and Mac.",
 
     q6: "I already have version 1.2 on Android. Will I lose my notes?",
-    a6: "No. If you downloaded it from this page, install 1.5 over it and your notes stay where they are. Saving a backup first never hurts.",
+    a6: "No. If you downloaded it from this page, install the new version over it and your notes stay where they are. Saving a backup first never hurts.",
     q7: "Do Windows and Mac have the same features as Android?",
-    a7: "Almost all of them, and always on the same version. The widget is for Android only, and the daily reminder is on Android and Mac.",
+    a7: "Almost all of them. Dictation without internet is only on Android for now. The widget is for Android only, and the daily reminder is on Android and Mac.",
     q8: "How do I find out about new versions?",
     a8: "On Windows and Mac, the app tells you when you open it and you decide whether to update. If you are still on 1.2, install this version by hand once, because that one doesn't tell you yet. On Android, download the new version here and install it over the old one.",
 
@@ -203,6 +226,20 @@ const TRANSLATIONS = {
     nav_features: "Funciones",
     nav_news: "Novedades",
     nav_faq: "Preguntas",
+    nav_more: "Otros productos",
+
+    /* Other products page */
+    o_page: "Otros productos · NoteLink",
+    o_meta: "Otras apps y herramientas del creador de NoteLink, para descargar gratis.",
+    o_sub: "Otras cosas que vamos haciendo, además de NoteLink.",
+    nn_alt: "NautaNotch: quedan 23:46:56 de internet, y aviso de que Claude terminó",
+    nn_1: "Un notch siempre a la vista en tu PC con el tiempo que te queda de internet Nauta. Te avisa a los 30, 10, 5 y 1 minutos, y conectas o desconectas desde ahí.",
+    nn_2: "Si usas Claude Code, también te dice si está trabajando, si terminó o si te necesita. Y cuando abres el navegador, se aparta de las pestañas.",
+    nn_how: "Cómo instalarlo",
+    nn_i1: "Descomprime el archivo en una carpeta fija y abre NautaNotch.exe.",
+    nn_i2: "Windows puede mostrar un aviso, porque el programa es nuevo y no tiene firma digital.",
+    nn_i3: "Para que se abra al encender el PC, haz clic derecho en el notch y elige «Iniciar con Windows».",
+    nn_note: "No es un programa oficial de ETECSA. Tu contraseña se guarda cifrada en tu PC y solo se envía al portal de Nauta.",
 
     /* Hero */
     h1a: "Escribe tus gastos",
@@ -241,13 +278,20 @@ const TRANSLATIONS = {
 
     /* Downloads */
     d_title: "Descarga NoteLink",
-    d_sub: "Gratis y sin límites. La misma versión para Android, Windows y Mac.",
+    d_sub: "Gratis y sin límites, para Android, Windows y Mac.",
     goalOf: "{saved} de {target}",
     d_version: "Versión",
     d_yours: "Tu dispositivo",
     d_get: "Descargar",
     d_how: "Cómo instalarla",
     d_android_req: "Android 7.0 o posterior",
+    d_arch: "Tipo de móvil",
+    d_arch_64: "ARM64 (64 bits)",
+    d_arch_32: "ARM de 32 bits (antiguos)",
+    d_best: "Recomendada",
+    d_arch_64_hint: "Para casi todos los móviles. Si no se instala, elige la de 32 bits.",
+    d_arch_32_hint: "Solo para móviles antiguos, en los que la de ARM64 no se instala.",
+    d_arch_yours: "Es la que le toca a este móvil.",
     d_android_1: "Abre en tu teléfono el archivo descargado.",
     d_android_2: "Si Android lo pide, permite que tu navegador instale aplicaciones.",
     d_android_3: "Si dice que no se puede instalar sobre la que ya tienes, guarda una copia de seguridad desde el menú, desinstala la anterior e importa la copia en la nueva.",
@@ -301,7 +345,9 @@ const TRANSLATIONS = {
     w_month: "Este mes $121,40",
     w_goal: "meta viaje 500",
     w_goal_p: "$200,00 ahorrados · faltan $300,00",
-    w_new: "Lo más nuevo de la versión 1.5 y la 1.4",
+    w_new: "Lo más nuevo de las versiones 1.6, 1.5 y 1.4",
+    w6: "Dictado sin internet",
+    w6_t: "Di «almuerzo doce mil» y queda escrito. Tu voz se transcribe en tu móvil y el audio no se envía a nadie. Ya está en Android y pronto llegará a Windows y Mac.",
     w0: "Historial en línea de tiempo",
     w0_t: "Todas tus notas ordenadas por fecha. Las que eliminas se quedan en su sitio y las restauras con un toque.",
     w1: "Metas de ahorro",
@@ -322,7 +368,7 @@ const TRANSLATIONS = {
     x_debt: "Deudas",
     x_debt_t: "Quién te debe y a quién debes, con el total neto. Márcala cuando quede saldada.",
     x_voice: "Dictado",
-    x_voice_t: "Dile a tu teléfono «almuerzo doce» y la línea queda escrita y sumada.",
+    x_voice_t: "Di «almuerzo doce» y la línea queda escrita y sumada, también sin internet.",
 
     /* Themes */
     t_title: "Cuatro temas. Pruébalos en esta página.",
@@ -350,9 +396,9 @@ const TRANSLATIONS = {
     a5: "Todavía no. Por ahora NoteLink está disponible para Android, Windows y Mac.",
 
     q6: "Ya tengo la 1.2 en Android. ¿Pierdo mis notas?",
-    a6: "No. Si la descargaste de esta página, instala la 1.5 encima y tus notas seguirán en su sitio. Aun así, nunca está de más guardar antes una copia de seguridad.",
+    a6: "No. Si la descargaste de esta página, instala la versión nueva encima y tus notas seguirán en su sitio. Aun así, nunca está de más guardar antes una copia de seguridad.",
     q7: "¿Windows y Mac tienen las mismas funciones que Android?",
-    a7: "Casi todas, y siempre en la misma versión. El widget es solo para Android, y el recordatorio diario está en Android y Mac.",
+    a7: "Casi todas. El dictado sin internet está por ahora solo en Android. El widget es solo para Android, y el recordatorio diario está en Android y Mac.",
     q8: "¿Cómo me entero de las versiones nuevas?",
     a8: "En Windows y Mac, la app te avisa al abrirla y tú decides si actualizas. Si todavía tienes la 1.2, instala esta versión a mano una vez, porque aquella aún no avisa. En Android, descarga aquí la versión nueva e instálala encima.",
 
@@ -454,11 +500,15 @@ export function applyTranslations() {
     element.setAttribute("aria-label", t(element.getAttribute("data-t-label")));
   });
 
+  document.querySelectorAll("[data-t-alt]").forEach((element) => {
+    element.setAttribute("alt", t(element.getAttribute("data-t-alt")));
+  });
+
   document.documentElement.lang = lang;
-  document.title = t("title");
+  document.title = t(document.body.dataset.title || "title");
 
   const meta = document.querySelector('meta[name="description"]');
-  if (meta) meta.setAttribute("content", t("meta"));
+  if (meta) meta.setAttribute("content", t(document.body.dataset.meta || "meta"));
 
   const langGroup = document.querySelector(".lang");
   if (langGroup) langGroup.setAttribute("aria-label", t("langLabel"));

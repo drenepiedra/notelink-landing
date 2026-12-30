@@ -3,16 +3,29 @@
   "updatedAt": "2026-11-17T00:00:00.000Z",
   "posts": [
     {
+      "sha": "release-1.6.0",
+      "date": "2026-12-30T13:00:00-05:00",
+      "tag": "novedad",
+      "es": {
+        "title": "NoteLink 1.6: dicta tus gastos sin internet",
+        "body": "Di «almuerzo doce mil» y la línea queda escrita. Tu voz se transcribe en tu propio móvil con TinyASR: el audio no se envía a nadie. Además, la descarga para Android pesa mucho menos y puedes elegir la de tu móvil. Ya está para Android; Windows y Mac llegarán después."
+      },
+      "en": {
+        "title": "NoteLink 1.6: dictate your spending without internet",
+        "body": "Say “lunch twelve thousand” and the line is written. Your voice is transcribed on your own phone with TinyASR: the audio is never sent to anyone. The Android download is also much smaller, and you can pick the one for your phone. Out now for Android; Windows and Mac will follow."
+      }
+    },
+    {
       "sha": "release-1.5.0",
       "date": "2026-12-24T11:40:00-05:00",
       "tag": "novedad",
       "es": {
         "title": "NoteLink 1.5: tu historial, en una línea de tiempo",
-        "body": "El historial reúne todas tus notas en una sola línea, ordenadas por fecha y con su total. Las que eliminas se quedan en su sitio para que las restaures o las borres para siempre. Sale a la vez para Android, Windows y Mac."
+        "body": "El historial reúne todas tus notas en una sola línea, ordenadas por fecha y con su total. Las que eliminas se quedan en su sitio para que las restaures o las borres para siempre. Ya está para Android; Windows y Mac llegarán después."
       },
       "en": {
         "title": "NoteLink 1.5: your history, on a timeline",
-        "body": "History brings all your notes together on a single line, in order by date and with their totals. The ones you delete keep their place, so you can restore them or erase them for good. Out for Android, Windows and Mac at once."
+        "body": "History brings all your notes together on a single line, in order by date and with their totals. The ones you delete keep their place, so you can restore them or erase them for good. Out now for Android; Windows and Mac will follow."
       }
     },
     {
@@ -21,11 +34,11 @@
       "tag": "fix",
       "es": {
         "title": "NoteLink 1.4.1: «Exportar CSV» ya se ve entero",
-        "body": "En los teléfonos con barra de gestos, el botón «Exportar CSV» del resumen del mes quedaba tapado. Ya no, y la lista de categorías aprendidas tampoco. Sale a la vez para Android, Windows y Mac."
+        "body": "En los teléfonos con barra de gestos, el botón «Exportar CSV» del resumen del mes quedaba tapado. Ya no, y la lista de categorías aprendidas tampoco. Ya está para Android; Windows y Mac llegarán después."
       },
       "en": {
         "title": "NoteLink 1.4.1: “Export CSV” is fully visible",
-        "body": "On phones with a gesture bar, the “Export CSV” button in the month summary was covered. Not anymore, and neither is the list of learned categories. Out for Android, Windows and Mac at once."
+        "body": "On phones with a gesture bar, the “Export CSV” button in the month summary was covered. Not anymore, and neither is the list of learned categories. Out now for Android; Windows and Mac will follow."
       }
     },
     {
