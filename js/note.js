@@ -4,7 +4,7 @@
  * answer it gives in NoteLink. Nothing typed leaves the page.
  */
 
-import { getLang, getNoteLines, onLangChange, t } from "./i18n.js";
+import { getLang, getNoteLines, money, onLangChange, t } from "./i18n.js";
 
 const MAX_LINES = 40;
 const CATEGORIES = [
@@ -12,11 +12,15 @@ const CATEGORIES = [
   "shopping", "education", "debt", "pets", "other",
 ];
 
+const MAX_COLUMNS = 5;
+const columns = new Map();
+
 const reducedMotion =
   !!window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 let list;
 let typing = 0;
+let selected = null;
 
 const inputs = () => Array.from(list.querySelectorAll("input"));
 
@@ -78,10 +82,13 @@ function calculate() {
     input.setAttribute("aria-label", t("lineLabel") + " " + (index + 1));
     input.placeholder = index === rows.length - 1 && index > 0 ? t("placeholder") : "";
 
+    delete row.dataset.category;
     if (line.value && !line.income && !line.total && !isWhatIf) {
       const amount = toNumber(line.value);
+      const category = CATEGORIES.includes(line.category) ? line.category : "other";
       if (amount > 0) {
-        byCategory.set(line.category, (byCategory.get(line.category) || 0) + amount);
+        byCategory.set(category, (byCategory.get(category) || 0) + amount);
+        row.dataset.category = category;
       }
     }
   });
@@ -92,43 +99,53 @@ function calculate() {
   renderSummary(byCategory);
 }
 
+/* One column per category, the largest first; the same button is reused so its
+   height animates. Tapping it marks its lines in the note. */
 function renderSummary(byCategory) {
-  const total = Array.from(byCategory.values()).reduce((sum, amount) => sum + amount, 0);
-  const entries = Array.from(byCategory).sort((a, b) => b[1] - a[1]);
-  const format = new Intl.NumberFormat(getLang() === "es" ? "es-CO" : "en-US", {
-    minimumFractionDigits: 2,
-    maximumFractionDigits: 2,
+  const holder = document.querySelector("[data-columns]");
+  if (!holder) return;
+
+  const entries = Array.from(byCategory).sort((a, b) => b[1] - a[1]).slice(0, MAX_COLUMNS);
+  const largest = entries.length ? entries[0][1] : 1;
+  if (!byCategory.has(selected)) selected = null;
+
+  columns.forEach((column, id) => {
+    if (entries.some(([entry]) => entry === id)) return;
+    column.remove();
+    columns.delete(id);
   });
 
-  setText("[data-category-total]", "$" + format.format(total));
-
-  const bar = document.querySelector("[data-bar]");
-  const rows = document.querySelector("[data-categories]");
-  bar.replaceChildren();
-  rows.replaceChildren();
-
-  entries.forEach(([id, amount]) => {
-    const known = CATEGORIES.includes(id) ? id : "other";
-    const share = (amount / total) * 100;
-    const color = `var(--c-${known})`;
-
-    const segment = document.createElement("span");
-    segment.style.flexGrow = String(amount);
-    segment.style.background = color;
-    bar.append(segment);
-
-    const row = document.createElement("li");
-    const dot = document.createElement("i");
-    dot.style.background = color;
-    const name = document.createElement("span");
-    name.textContent = t("cat_" + known);
-    const percent = document.createElement("small");
-    percent.textContent = Math.round(share) + "%";
-    const value = document.createElement("b");
-    value.textContent = "$" + format.format(amount);
-    row.append(dot, name, percent, value);
-    rows.append(row);
+  entries.forEach(([id, amount], index) => {
+    let column = columns.get(id);
+    if (!column) {
+      column = document.createElement("button");
+      column.type = "button";
+      column.className = "column";
+      column.style.setProperty("--color", `var(--c-${id})`);
+      column.append(document.createElement("i"), document.createElement("span"));
+      column.addEventListener("click", () => {
+        selected = selected === id ? null : id;
+        finish();
+        calculate();
+      });
+      columns.set(id, column);
+    }
+    column.style.setProperty("--ratio", amount / largest);
+    column.lastElementChild.textContent = t("cat_" + id);
+    column.setAttribute("aria-label", `${t("cat_" + id)}: ${money(amount)}`);
+    column.setAttribute("aria-pressed", String(selected === id));
+    if (holder.children[index] !== column) holder.insertBefore(column, holder.children[index] || null);
   });
+
+  holder.classList.toggle("is-picked", !!selected);
+  list.classList.toggle("is-picked", !!selected);
+  inputs().forEach((input) => {
+    const row = input.parentElement;
+    row.classList.toggle("is-match", !!selected && row.dataset.category === selected);
+  });
+  document.querySelector("[data-chart-text]").textContent = !entries.length
+    ? t("s_empty")
+    : selected ? `${t("cat_" + selected)}: ${money(byCategory.get(selected))}` : t("s_hint");
 }
 
 function fill(lines) {
@@ -214,9 +231,11 @@ function onKeydown(event) {
   if (next) next.focus({ preventScroll: false });
 }
 
-/** Puts an example on the first free line at the end of the note. */
-function tryExample(text) {
+/** Puts a line on the first free place at the end of the note. */
+export function addLine(text) {
+  if (!list) return;
   finish();
+  selected = null;
 
   let last = inputs().pop();
   if (last.value) last = addAfter(last.parentElement);
@@ -257,7 +276,7 @@ export function initNote() {
   });
 
   document.querySelectorAll("[data-example]").forEach((button) => {
-    button.addEventListener("click", () => tryExample(button.textContent));
+    button.addEventListener("click", () => addLine(button.textContent));
   });
 
   onLangChange(() => {
