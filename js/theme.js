@@ -1,6 +1,6 @@
 /**
- * Theme switching. The page wears the same four themes as the app; the header
- * button jumps between light and dark, the swatches pick one directly.
+ * Theme switching. The header button turns the page light or dark; the swatches
+ * dress the live note in one of the four themes of the app.
  */
 
 import { onLangChange, t } from "./i18n.js";
@@ -27,15 +27,11 @@ function sync() {
   const button = document.querySelector("[data-theme-btn]");
   if (button) button.setAttribute("aria-label", t(theme === DARK ? "themeL" : "themeD"));
 
-  document.querySelectorAll("[data-set-theme]").forEach((swatch) => {
-    swatch.setAttribute("aria-pressed", String(swatch.dataset.setTheme === theme));
-  });
-
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) {
     meta.setAttribute(
       "content",
-      getComputedStyle(document.documentElement).getPropertyValue("--bg").trim()
+      getComputedStyle(document.documentElement).getPropertyValue("--page").trim()
     );
   }
 }
@@ -55,19 +51,11 @@ function setTheme(theme, persist) {
 }
 
 export function initTheme() {
-  let lastLight = currentTheme() === DARK ? THEMES[0] : currentTheme();
+  const light = currentTheme() === DARK ? THEMES[0] : currentTheme();
 
   document.addEventListener("click", (event) => {
-    const swatch = event.target.closest("[data-set-theme]");
-    if (swatch) {
-      const theme = swatch.dataset.setTheme;
-      if (theme !== DARK) lastLight = theme;
-      setTheme(theme, true);
-      return;
-    }
-
     if (event.target.closest("[data-theme-btn]")) {
-      setTheme(currentTheme() === DARK ? lastLight : DARK, true);
+      setTheme(currentTheme() === DARK ? light : DARK, true);
     }
   });
 
@@ -80,4 +68,23 @@ export function initTheme() {
 
   onLangChange(sync);
   sync();
+  initNoteTheme();
+}
+
+function initNoteTheme() {
+  const note = document.querySelector("[data-note-theme]");
+  const swatches = document.querySelectorAll("[data-set-theme]");
+  if (!note) return;
+
+  const wear = (theme) => {
+    note.setAttribute("data-theme", theme);
+    swatches.forEach((swatch) => {
+      swatch.setAttribute("aria-pressed", String(swatch.dataset.setTheme === theme));
+    });
+  };
+
+  swatches.forEach((swatch) => {
+    swatch.addEventListener("click", () => wear(swatch.dataset.setTheme));
+  });
+  wear(note.dataset.theme);
 }

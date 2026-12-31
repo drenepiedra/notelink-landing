@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NoteLink · Escribe tus gastos como los dices</title>
   <meta name="description" content="Un bloc de notas que entiende tus gastos tal como los escribes y hace las cuentas. Gratis para Android, Windows y Mac, sin crear una cuenta.">
-  <meta name="theme-color" content="#EFF1F5">
+  <meta name="theme-color" content="#F2F1EE">
   <link rel="canonical" href="https://drenepiedra.github.io/notelink-landing/">
   <link rel="icon" type="image/png" sizes="64x64" href="img/icon-64.png">
   <link rel="apple-touch-icon" href="img/icon-192.png">
@@ -36,8 +36,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Onest:wght@500;600;700;800&amp;display=swap">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/mosaic.css">
 
   <script src="js/engine.js" defer></script>
   <script type="module" src="js/main.js"></script>
@@ -65,48 +66,21 @@
   </div>
 </header>
 
-<main>
-  <section class="hero wrap">
-    <h1><span data-t="h1a">Escribe tus gastos</span> <span class="accent" data-t="h1b">como los dices.</span></h1>
-    <div class="hero-side">
-      <p data-t="sub">NoteLink es un bloc de notas que entiende cada línea y hace las cuentas por ti. Es gratis, no pide cuenta y tus notas se quedan en tu dispositivo.</p>
+<main class="wrap">
+  <div class="mosaic">
+    <section class="tile t-hero">
+      <h1 data-t="h1">Un bloc de notas que sabe sumar.</h1>
+      <p data-t="sub">Escribe tus gastos como los dices y NoteLink hace las cuentas. Es gratis, no pide cuenta y tus notas se quedan en tu dispositivo.</p>
       <div class="hero-actions">
-        <a class="btn btn-main btn-big" href="#descargas" data-main-download><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 10.500l5 5 5-5"/><path d="M5 20h14"/></svg><span data-t="dl_any">Descargar NoteLink</span></a>
-        <a class="link" href="#descargas" data-t="dl_others">Android, Windows y Mac</a>
+        <a class="btn btn-ink" href="#descargas" data-main-download><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 10.500l5 5 5-5"/><path d="M5 20h14"/></svg><span data-t="dl_any">Descargar NoteLink</span></a>
+        <a class="link-ink" href="#descargas" data-t="dl_others">Android, Windows y Mac</a>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- The note: works like the app (js/note.js + js/engine.js) -->
-  <section class="wrap" aria-label="Prueba la nota de NoteLink" data-t-label="noteLabel">
-    <div class="app">
-      <aside class="side">
-        <div class="side-brand"><img src="img/icon-192.png" alt="" width="28" height="28">NoteLink</div>
-        <p class="side-label" data-t="notes">Notas</p>
-        <ul class="side-list m">
-          <li class="is-active"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h8.5L19 7v14.5H6z"/><path d="M14 2.5V7.5h5"/></svg><span data-t="tabMonth">Diciembre</span><b data-spent>$121,40</b></li>
-          <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h8.5L19 7v14.5H6z"/><path d="M14 2.5V7.5h5"/></svg><span data-t="tabTrip">Viaje</span></li>
-          <li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h8.5L19 7v14.5H6z"/><path d="M14 2.5V7.5h5"/></svg><span data-t="tabHome">Casa</span></li>
-        </ul>
-        <p class="side-label" data-t="finances">Finanzas</p>
-        <ul class="side-list">
-          <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M12 12h9"/></svg><span data-t="m_summary">Resumen del mes</span></li>
-          <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4M8 9h8M8 12h8M8 15h5"/></svg><span data-t="m_scan">Escanear nota</span></li>
-          <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="1.500"/><circle cx="12" cy="12" r="2.500"/></svg><span data-t="m_debts">Deudas</span></li>
-          <li><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="1.500"/><path d="M4 10h16M8 3v4M16 3v4"/></svg><span data-t="m_calendar">Calendario</span></li>
-        </ul>
-        <p class="side-label" data-t="theme">Tema</p>
-        <div class="side-themes">
-          <button type="button" class="swatch" data-set-theme="lila" aria-pressed="false"><i class="sw-lila" aria-hidden="true"></i><span data-t="t_lila">Lila</span></button><button type="button" class="swatch" data-set-theme="noche" aria-pressed="false"><i class="sw-noche" aria-hidden="true"></i><span data-t="t_noche">Noche</span></button><button type="button" class="swatch" data-set-theme="ambar" aria-pressed="false"><i class="sw-ambar" aria-hidden="true"></i><span data-t="t_ambar">Ámbar</span></button><button type="button" class="swatch" data-set-theme="clasico" aria-pressed="false"><i class="sw-clasico" aria-hidden="true"></i><span data-t="t_clasico">Clásico</span></button>
-        </div>
-      </aside>
-      <div class="note">
-        <div class="tabs m" aria-hidden="true">
-          <span class="is-active"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h8.5L19 7v14.5H6z"/><path d="M14 2.5V7.5h5"/></svg><span data-t="tabMonth">Diciembre</span></span>
-          <span><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h8.5L19 7v14.5H6z"/><path d="M14 2.5V7.5h5"/></svg><span data-t="tabTrip">Viaje</span></span>
-          <span><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h8.5L19 7v14.5H6z"/><path d="M14 2.5V7.5h5"/></svg><span data-t="tabHome">Casa</span></span>
-        </div>
-        <ol class="lines m" data-note>
+    <!-- The note: works like the app (js/note.js + js/engine.js) -->
+    <section class="tile t-note" data-theme="noche" data-note-theme aria-label="Prueba la nota de NoteLink" data-t-label="noteLabel">
+      <p class="note-hint" data-t="tryit">Esta nota funciona. Escribe en ella.</p>
+      <ol class="lines m" data-note>
               <li class="line"><span>Gastos de diciembre</span><output></output></li>
               <li class="line is-income"><span>sueldo 2.000</span><output>+$2.000,00</output></li>
               <li class="line"><span>almuerzo 12,50</span><output>$12,50</output></li>
@@ -116,31 +90,65 @@
               <li class="line"><span>ayer taxi 8</span><output>$8,00</output></li>
               <li class="line"><span>internet 30 (mitad)</span><output>$15,00</output></li>
         </ol>
-        <dl class="status m">
+      <dl class="status m">
           <div><dt data-t="spent">Gastos</dt><dd data-spent>$121,40</dd></div>
           <div class="is-income"><dt data-t="income">Ingresos</dt><dd data-income>$2.000,00</dd></div>
           <div class="is-balance"><dt data-t="balance">Balance</dt><dd data-balance>$1.878,60</dd></div>
         </dl>
-        <div class="keys m"><button type="button" data-symbol="+">+</button><button type="button" data-symbol="-">-</button><button type="button" data-symbol="×">×</button><button type="button" data-symbol="÷">÷</button><button type="button" data-symbol="/">/</button><button type="button" data-symbol="%">%</button><button type="button" data-symbol="(">(</button><button type="button" data-symbol=")">)</button><button type="button" data-symbol="?">?</button></div>
-      </div>
-    </div>
-    <div class="examples">
-      <p data-t="tryit">Esta nota funciona. Escribe en ella o agrega una de estas:</p>
-      <div class="m">
-        <button type="button" data-example data-t="ex1">café 3,20 x 8</button>
+      <div class="keys m"><button type="button" data-symbol="+">+</button><button type="button" data-symbol="-">-</button><button type="button" data-symbol="×">×</button><button type="button" data-symbol="÷">÷</button><button type="button" data-symbol="/">/</button><button type="button" data-symbol="%">%</button><button type="button" data-symbol="(">(</button><button type="button" data-symbol=")">)</button><button type="button" data-symbol="?">?</button></div>
+      <div class="chips m"><button type="button" data-example data-t="ex1">café 3,20 x 8</button>
         <button type="button" data-example data-t="ex2">gasté veinte en gasolina</button>
         <button type="button" data-example data-t="ex3">farmacia 15 + 7</button>
         <button type="button" data-example data-t="ex4">meta viaje 500</button>
         <button type="button" data-example data-t="ex5">ahorro viaje 50</button>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="block wrap" id="descargas">
-    <div class="block-head">
-      <h2 data-t="d_title">Descarga NoteLink</h2>
-      <p data-t="d_sub">Gratis y sin límites. La misma versión para Android, Windows y Mac.</p>
-    </div>
+    <section class="tile t-goal">
+      <h2 data-t="g_title">Meta: viaje</h2>
+      <p class="goal-share" data-goal-share>40 %</p>
+      <p class="goal-text m" data-goal-text></p>
+      <input class="goal-range" type="range" min="0" max="500" step="10" value="200" data-goal aria-label="Ahorrado para el viaje" data-t-label="g_label">
+    </section>
+
+    <section class="tile t-voice">
+      <h2 data-t="v_title">Dilo sin internet</h2>
+      <p class="voice-text" data-voice-text aria-live="polite"></p>
+      <div class="voice-row">
+        <button type="button" class="round" data-voice aria-label="Ver un ejemplo de dictado" data-t-label="v_label"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+        <span class="wave" aria-hidden="true"><i style="--h:35%;--d:0ms"></i><i style="--h:70%;--d:70ms"></i><i style="--h:50%;--d:140ms"></i><i style="--h:95%;--d:210ms"></i><i style="--h:60%;--d:280ms"></i><i style="--h:85%;--d:350ms"></i><i style="--h:40%;--d:420ms"></i><i style="--h:75%;--d:490ms"></i><i style="--h:30%;--d:560ms"></i></span>
+      </div>
+    </section>
+
+    <section class="tile t-chart">
+      <h2 data-t="s_title">¿A dónde se fue?</h2>
+      <p class="chart-text" data-chart-text aria-live="polite"></p>
+      <div class="columns" data-columns></div>
+    </section>
+
+    <section class="tile t-photo">
+      <h2 data-t="c_title">De la foto a la nota</h2>
+      <div class="cam" data-cam="ready">
+        <div class="cam-view" aria-hidden="true"><ul class="paper"><li data-t="c_l0">Mercado</li><li data-t="c_l1">arroz 4,50</li><li data-t="c_l2">pollo 12</li><li data-t="c_l3">tomates 3,20</li><li data-t="c_l4">pan 2</li></ul><span class="beam"></span></div>
+        <div class="cam-sheet m"><ol><li><span data-t="c_l1">arroz 4,50</span><b data-t="c_v1">$4,50</b></li><li><span data-t="c_l2">pollo 12</span><b data-t="c_v2">$12,00</b></li><li><span data-t="c_l3">tomates 3,20</span><b data-t="c_v3">$3,20</b></li><li><span data-t="c_l4">pan 2</span><b data-t="c_v4">$2,00</b></li><li class="is-total"><span data-t="c_total">Total</span><b data-t="c_v5">$21,70</b></li></ol></div>
+        <button type="button" class="btn cam-btn" data-cam-btn></button>
+      </div>
+    </section>
+
+    <section class="tile t-theme">
+      <h2 data-t="t_title">Cambia de tema</h2>
+      <div class="swatches"><button type="button" class="swatch" data-set-theme="lila" aria-pressed="false"><i class="sw-lila" aria-hidden="true"></i><span data-t="t_lila">Lila</span></button><button type="button" class="swatch" data-set-theme="noche" aria-pressed="false"><i class="sw-noche" aria-hidden="true"></i><span data-t="t_noche">Noche</span></button><button type="button" class="swatch" data-set-theme="ambar" aria-pressed="false"><i class="sw-ambar" aria-hidden="true"></i><span data-t="t_ambar">Ámbar</span></button><button type="button" class="swatch" data-set-theme="clasico" aria-pressed="false"><i class="sw-clasico" aria-hidden="true"></i><span data-t="t_clasico">Clásico</span></button></div>
+    </section>
+
+    <section class="tile t-daily">
+      <div class="daily-row"><h2 data-t="w2">Recordatorio diario</h2><button type="button" class="switch" role="switch" aria-checked="true" data-daily aria-label="Recordatorio diario" data-t-label="w2"></button></div>
+      <p data-daily-text aria-live="polite"></p>
+    </section>
+  </div>
+
+  <section id="descargas" class="band">
+    <h2 data-t="d_title">Descarga NoteLink</h2>
+    <p data-t="d_sub">Gratis y sin límites. La misma versión para Android, Windows y Mac.</p>
     <div class="dls">
         <article class="dl" data-system="android">
           <div class="dl-head"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.5l1.8-3.2a.4.4 0 0 0-.7-.4l-1.9 3.3a11.500 11.500 0 0 0-9.600 0L5.300 5.900a.4.4 0 0 0-.7.4l1.800 3.200A10.800 10.800 0 0 0 1 18h22a10.800 10.800 0 0 0-5.400-8.500zM7 15.200a1.200 1.200 0 1 1 0-2.400 1.200 1.200 0 0 1 0 2.400zm10 0a1.200 1.200 0 1 1 0-2.400 1.200 1.200 0 0 1 0 2.400z"/></svg><h3>Android</h3><span class="dl-yours" data-t="d_yours">Tu dispositivo</span></div>
@@ -196,109 +204,52 @@
     </div>
   </section>
 
-  <section class="block wrap split" id="funciones">
-    <div>
-      <h2 data-t="s_title">El mes se suma solo</h2>
-      <p data-t="s_text">NoteLink pone cada gasto en su categoría según las palabras que usas. Este resumen está leyendo la nota de arriba: cambia una línea y verás cómo se mueve.</p>
-      <p data-t="s_text2">En la app también puedes fijar un presupuesto mensual, recibir un aviso al llegar al 80 %, comparar con el mes anterior y exportar todo a CSV.</p>
-    </div>
-    <div class="summary m">
-      <p class="summary-label" data-t="s_spent">Gastado este mes</p>
-      <p class="summary-total" data-category-total>$121,40</p>
-      <div class="bar" data-bar></div>
-      <ul data-categories></ul>
-    </div>
-  </section>
-
-  <section class="block wrap split split--flip">
-    <div>
-      <h2 data-t="c_title">Del papel a la nota, con una foto</h2>
-      <p data-t="c_text">Haz una foto de una lista escrita a mano o de un recibo. NoteLink la lee en el propio dispositivo, te deja corregirla y la convierte en una nota nueva.</p>
-    </div>
-    <div class="scan" aria-hidden="true">
-      <ul class="paper">
-            <li data-t="c_l0">Mercado</li>
-            <li data-t="c_l1">arroz 4,50</li>
-            <li data-t="c_l2">pollo 12</li>
-            <li data-t="c_l3">tomates 3,20</li>
-            <li data-t="c_l4">pan 2</li>
-      </ul>
-      <svg class="scan-arrow" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-      <ol class="scan-note m">
-        <li><span data-t="c_l0">Mercado</span></li>
-        <li><span data-t="c_l1">arroz 4,50</span><b data-t="c_v1">$4,50</b></li>
-        <li><span data-t="c_l2">pollo 12</span><b data-t="c_v2">$12,00</b></li>
-        <li><span data-t="c_l3">tomates 3,20</span><b data-t="c_v3">$3,20</b></li>
-        <li><span data-t="c_l4">pan 2</span><b data-t="c_v4">$2,00</b></li>
-        <li class="is-total"><span data-t="c_total">Total</span><b data-t="c_v5">$21,70</b></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="block wrap" id="android">
-    <div class="split">
-      <div>
-        <h2 data-t="w_title">En Android, anota sin abrir la app</h2>
-        <p data-t="w_text">El nuevo widget muestra lo que has gastado hoy y en el mes, y su botón abre una línea para anotar un gasto desde la pantalla de inicio.</p>
-      </div>
-      <div class="home" aria-hidden="true">
-        <div class="widget">
-          <div>
-            <p data-t="w_today">Gastado hoy</p>
-            <p class="widget-amount m" data-t="w_amount">$20,50</p>
-            <p data-t="w_month">Este mes $121,40</p>
-          </div>
-          <span class="widget-add"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
-        </div>
-        <div class="goal m">
-          <p data-t="w_goal">meta viaje 500</p>
-          <div class="goal-bar"></div>
-          <small data-t="w_goal_p">$200,00 ahorrados · faltan $300,00</small>
-        </div>
-      </div>
-    </div>
-    <h3 class="more-title" data-t="w_new">Lo más nuevo de las versiones 1.6, 1.5 y 1.4</h3>
-    <dl class="more">
-      <div><dt data-t="w6">Dictado sin internet</dt><dd data-t="w6_t">Di «almuerzo doce mil» y queda escrito. Tu voz se transcribe en tu dispositivo, en Android, Windows y Mac, y el audio no se envía a nadie.</dd></div><div><dt data-t="w0">Historial en línea de tiempo</dt><dd data-t="w0_t">Todas tus notas ordenadas por fecha. Las que eliminas se quedan en su sitio y las restauras con un toque.</dd></div><div><dt data-t="w1">Metas de ahorro</dt><dd data-t="w1_t">Escribe «meta viaje 500» y luego «ahorro viaje 50» en cualquier nota. La barra de la meta se llena sola.</dd></div><div><dt data-t="w2">Recordatorio diario</dt><dd data-t="w2_t">Un aviso al día, a la hora que elijas, para que no se te olvide anotar los gastos.</dd></div><div><dt data-t="w3">Categorías que aprenden</dt><dd data-t="w3_t">Corrige una categoría una vez y NoteLink la recordará. Puedes revisar y borrar lo aprendido.</dd></div><div><dt data-t="w4">La moneda de tu país</dt><dd data-t="w4_t">La moneda automática ahora sigue a tu país, cada una aparece con su bandera y se añade el peso cubano.</dd></div>
-    </dl>
-  </section>
-
-  <section class="block wrap">
+  <section id="funciones" class="band">
     <h2 data-t="x_title">Y lo que rodea a tus gastos</h2>
-    <dl class="more">
-      <div><dt data-t="x_clip">Portapapeles</dt><dd data-t="x_clip_t">Los enlaces que copias se guardan con su título y su precio mientras la app está abierta. Si algo tiene precio, pásalo a una nota como gasto.</dd></div>
-      <div><dt data-t="x_cal">Calendario</dt><dd data-t="x_cal_t">Facturas, ingresos y suscripciones por fecha, con un recordatorio dos días antes y otro el mismo día.</dd></div>
-      <div><dt data-t="x_debt">Deudas</dt><dd data-t="x_debt_t">Quién te debe y a quién debes, con el total neto. Márcala cuando quede saldada.</dd></div>
-      <div><dt data-t="x_voice">Dictado</dt><dd data-t="x_voice_t">Di «almuerzo doce» y la línea queda escrita y sumada, también sin internet.</dd></div>
-    </dl>
-  </section>
-
-  <section class="block wrap">
-    <h2 data-t="t_title">Cuatro temas. Pruébalos en esta página.</h2>
-    <div class="themes">
-      <button type="button" class="theme-card" data-theme="lila" data-set-theme="lila" aria-pressed="false"><span data-t="t_lila">Lila</span><span class="m" aria-hidden="true"><i>1</i>taxi<b>$8</b></span><span class="m" aria-hidden="true"><i>2</i>netflix<b>$12</b></span><span class="m" aria-hidden="true"><i>3</i>total<b class="tint">$20</b></span></button><button type="button" class="theme-card" data-theme="noche" data-set-theme="noche" aria-pressed="false"><span data-t="t_noche">Noche</span><span class="m" aria-hidden="true"><i>1</i>taxi<b>$8</b></span><span class="m" aria-hidden="true"><i>2</i>netflix<b>$12</b></span><span class="m" aria-hidden="true"><i>3</i>total<b class="tint">$20</b></span></button><button type="button" class="theme-card" data-theme="ambar" data-set-theme="ambar" aria-pressed="false"><span data-t="t_ambar">Ámbar</span><span class="m" aria-hidden="true"><i>1</i>taxi<b>$8</b></span><span class="m" aria-hidden="true"><i>2</i>netflix<b>$12</b></span><span class="m" aria-hidden="true"><i>3</i>total<b class="tint">$20</b></span></button><button type="button" class="theme-card" data-theme="clasico" data-set-theme="clasico" aria-pressed="false"><span data-t="t_clasico">Clásico</span><span class="m" aria-hidden="true"><i>1</i>taxi<b>$8</b></span><span class="m" aria-hidden="true"><i>2</i>netflix<b>$12</b></span><span class="m" aria-hidden="true"><i>3</i>total<b class="tint">$20</b></span></button>
+    <div class="mosaic mosaic--more">
+      <div class="tile t-cal">
+        <h3 data-t="x_cal">Calendario</h3>
+        <p class="cal-month" data-cal-month></p>
+        <div class="cal m" data-cal></div>
+        <p class="cal-text" data-cal-text aria-live="polite"></p>
+      </div>
+      <div class="tile t-debts">
+        <h3 data-t="x_debt">Deudas</h3>
+        <p data-t="x_debt_t">Quién te debe y a quién debes, con el total neto. Márcala cuando quede saldada.</p>
+        <ul class="debts"><li><label><input type="checkbox" data-debt="20"><span><b>Laura</b><small data-t="de1">Cena del viernes</small></span><output class="m"></output></label></li><li><label><input type="checkbox" data-debt="10"><span><b>Mateo</b><small data-t="de2">Entradas del cine</small></span><output class="m"></output></label></li><li><label><input type="checkbox" data-debt="-45"><span><b>Sofía</b><small data-t="de3">Hotel del viaje</small></span><output class="m"></output></label></li><li><label><input type="checkbox" data-debt="17.5"><span><b>Andrés</b><small data-t="de4">Gasolina</small></span><output class="m"></output></label></li></ul>
+        <p class="debt-net"><span data-t="de_net">Total neto</span><b class="m" data-debt-net></b></p>
+      </div>
+      <div class="tile t-split">
+        <h3 data-t="sp_title">Divide la cuenta</h3>
+        <p class="split-line m" data-split-line></p>
+        <p class="split-total" data-split-total aria-live="polite"></p>
+        <div class="stepper"><button type="button" class="round" data-split="-1" aria-label="Una persona menos" data-t-label="sp_less"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"><path d="M5 12h14"/></svg></button><span data-split-people></span><button type="button" class="round" data-split="1" aria-label="Una persona más" data-t-label="sp_more"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></div>
+      </div>
+      <div class="tile t-widget">
+        <h3 data-t="w_title">Anota desde la pantalla de inicio</h3>
+        <div class="widget"><div><small data-t="w_today">Gastado hoy</small><b class="m" data-widget-total></b><small data-widget-last></small></div><button type="button" class="round" data-widget aria-label="Anotar un café" data-t-label="w_add"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button></div>
+      </div>
+      <div class="tile t-small"><h3 data-t="w0">Historial en línea de tiempo</h3><p data-t="w0_t">Todas tus notas ordenadas por fecha. Las que eliminas se quedan en su sitio y las restauras con un toque.</p></div>
+      <div class="tile t-small"><h3 data-t="w3">Categorías que aprenden</h3><p data-t="w3_t">Corrige una categoría una vez y NoteLink la recordará. Puedes revisar y borrar lo aprendido.</p></div>
+      <div class="tile t-small"><h3 data-t="b_title">Presupuesto y CSV</h3><p data-t="b_text">Fija un presupuesto mensual, recibe un aviso al llegar al 80 %, compara con el mes anterior y exporta todo a CSV.</p></div>
+      <div class="tile t-small"><h3 data-t="x_clip">Portapapeles</h3><p data-t="x_clip_t">Los enlaces que copias se guardan con su título y su precio mientras la app está abierta. Si algo tiene precio, pásalo a una nota como gasto.</p></div>
+      <div class="tile t-small"><h3 data-t="w4">La moneda de tu país</h3><p data-t="w4_t">La moneda automática ahora sigue a tu país, cada una aparece con su bandera y se añade el peso cubano.</p></div>
+      <div class="tile t-privacy">
+        <h3 data-t="p_title">Tus cuentas son solo tuyas</h3>
+        <div><p data-t="p_text">No hay que crear una cuenta ni tenemos servidores: las notas se guardan en tu dispositivo, sin anuncios ni rastreo. Para llevarlas a otro equipo, exporta una copia de seguridad e impórtala allí.</p><a href="docs/privacy-policy.html" data-t="p_link">Leer la política de privacidad</a></div>
+      </div>
     </div>
   </section>
 
-  <section class="block wrap privacy">
-    <h2 data-t="p_title">Tus cuentas son solo tuyas</h2>
-    <div>
-      <p data-t="p_text">No hay que crear una cuenta ni tenemos servidores: las notas se guardan en tu dispositivo, sin anuncios ni rastreo. Para llevarlas a otro equipo, exporta una copia de seguridad e impórtala allí.</p>
-      <a class="link" href="docs/privacy-policy.html" data-t="p_link">Leer la política de privacidad</a>
-    </div>
-  </section>
-
-  <section class="block wrap" id="novedades">
-    <h2 data-t="blogh">Novedades</h2>
-    <div id="blog-list" class="posts" aria-live="polite">
-      <div class="blog-status" data-t="blogload">Cargando novedades...</div>
-    </div>
-    <button id="blog-more" type="button" class="btn btn-soft" hidden></button>
-  </section>
-
-  <section class="block wrap" id="preguntas">
-    <h2 data-t="faq">Preguntas frecuentes</h2>
-    <div class="faq">
+  <div class="mosaic mosaic--read">
+    <section class="tile t-news" id="novedades">
+      <h2 data-t="blogh">Novedades</h2>
+      <div id="blog-list" class="posts" aria-live="polite"><div class="blog-status" data-t="blogload">Cargando novedades...</div></div>
+      <button id="blog-more" type="button" class="btn btn-soft" hidden></button>
+    </section>
+    <section class="tile t-faq" id="preguntas">
+      <h2 data-t="faq">Preguntas frecuentes</h2>
+      <div class="faq">
         <details>
           <summary><span data-t="q1">¿De verdad es gratis?</span></summary>
           <p data-t="a1">Sí. NoteLink no tiene planes, compras ni límites de líneas, notas o enlaces.</p>
@@ -332,7 +283,8 @@
           <p data-t="a8">En Windows y Mac, la app te avisa al abrirla y tú decides si actualizas. Si todavía tienes la 1.2, instala esta versión a mano una vez, porque aquella aún no avisa. En Android, descarga aquí la versión nueva e instálala encima.</p>
         </details>
     </div>
-  </section>
+    </section>
+  </div>
 </main>
 
 <footer class="footer wrap">

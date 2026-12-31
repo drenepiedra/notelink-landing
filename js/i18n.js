@@ -32,9 +32,7 @@ const TRANSLATIONS = {
     nn_note: "This is not an official ETECSA program. Your password is stored encrypted on your PC and is only sent to the Nauta portal.",
 
     /* Hero */
-    h1a: "Write your spending",
-    h1b: "the way you say it.",
-    sub: "NoteLink is a notepad that understands every line and does the math for you. Free, with no account, and your notes stay on your device.",
+    sub: "Write your spending the way you say it and NoteLink does the math. It is free, asks for no account, and your notes stay on your device.",
     dl_any: "Download NoteLink",
     dl_android: "Download for Android",
     dl_windows: "Download for Windows",
@@ -45,21 +43,10 @@ const TRANSLATIONS = {
     noteLabel: "Try the NoteLink note",
     lineLabel: "Line",
     placeholder: "write an expense here",
-    notes: "Notes",
-    newNote: "New note",
-    tabMonth: "December",
-    tabTrip: "Trip",
-    tabHome: "Home",
-    finances: "Finances",
-    m_summary: "Month summary",
-    m_scan: "Scan note",
-    m_debts: "Debts",
-    m_calendar: "Calendar",
-    theme: "Theme",
     spent: "Spent",
     income: "Income",
     balance: "Balance",
-    tryit: "This note works. Write in it, or add one of these:",
+    tryit: "This note works. Write in it.",
     ex1: "coffee 3.20 x 8",
     ex2: "spent twenty on gas",
     ex3: "pharmacy 15 + 7",
@@ -95,11 +82,8 @@ const TRANSLATIONS = {
     d_mac_2: "The first time, macOS will say it can't verify the app, because it has no Apple signature yet.",
     d_mac_3: "Go to System Settings, Privacy & Security, and click “Open Anyway”.",
 
-    /* Summary */
-    s_title: "Your month adds itself up",
-    s_text: "NoteLink sorts each expense into a category from the words you use. This summary is reading the note above: change a line and watch it move.",
-    s_text2: "In the app you can also set a monthly budget, get a warning at 80%, compare with last month and export everything to CSV.",
-    s_spent: "Spent this month",
+    /* Categories */
+    s_title: "Where did it go?",
     cat_food: "Food",
     cat_groceries: "Groceries",
     cat_transport: "Transport",
@@ -112,9 +96,8 @@ const TRANSLATIONS = {
     cat_pets: "Pets",
     cat_other: "Other",
 
-    /* Scanner */
-    c_title: "From paper to note, in one photo",
-    c_text: "Take a picture of a handwritten list or a receipt. NoteLink reads it on the device, lets you correct it and turns it into a new note.",
+    /* Photo */
+    c_title: "From photo to note",
     c_l0: "Market",
     c_l1: "rice 4.50",
     c_l2: "chicken 12",
@@ -127,29 +110,19 @@ const TRANSLATIONS = {
     c_v4: "$2.00",
     c_v5: "$21.70",
 
-    /* New in Android */
-    w_title: "On Android, write it down without opening the app",
-    w_text: "The new widget shows what you have spent today and this month, and its button opens a line to add an expense right from the home screen.",
+    /* Widget and the rest */
+    w_hint: "Android widget",
+    w_title: "Write it from the home screen",
     w_today: "Spent today",
-    w_amount: "$20.50",
-    w_month: "This month $121.40",
-    w_goal: "goal trip 500",
-    w_goal_p: "$200.00 saved · $300.00 to go",
-    w_new: "New in versions 1.6, 1.5 and 1.4",
-    w6: "Dictation without internet",
-    w6_t: "Say “lunch twelve thousand” and it is written down. Your voice is transcribed on your device, on Android, Windows and Mac, and the audio is never sent to anyone.",
     w0: "History as a timeline",
     w0_t: "All your notes in order by date. The ones you delete keep their place, and one tap restores them.",
-    w1: "Savings goals",
-    w1_t: "Write “goal trip 500” and then “savings trip 50” in any note. The bar under the goal fills up on its own.",
     w2: "Daily reminder",
-    w2_t: "One notification a day, at the time you choose, so you don't forget to write down your expenses.",
     w3: "Categories that learn",
     w3_t: "Correct a category once and NoteLink remembers it for next time. You can review and delete what it has learned.",
     w4: "Your country's currency",
     w4_t: "The automatic currency now follows your country, each one appears with its flag, and the Cuban peso has been added.",
 
-    /* More */
+    /* What surrounds the note */
     x_title: "And what surrounds your spending",
     x_clip: "Clipboard",
     x_clip_t: "The links you copy are saved with their title and price while the app is open. If something has a price, add it to a note as an expense.",
@@ -157,11 +130,9 @@ const TRANSLATIONS = {
     x_cal_t: "Bills, income and subscriptions by date, with a reminder two days before and another on the day.",
     x_debt: "Debts",
     x_debt_t: "Who owes you and who you owe, with the net total. Tick it off when it's settled.",
-    x_voice: "Dictation",
-    x_voice_t: "Say “lunch twelve” and the line is written and added up, even without internet.",
 
     /* Themes */
-    t_title: "Four themes. Try them on this page.",
+    t_title: "Change the theme",
     t_lila: "Lilac",
     t_noche: "Night",
     t_ambar: "Amber",
@@ -206,6 +177,46 @@ const TRANSLATIONS = {
     tag_pago: "Purchases",
     tag_fix: "Fix",
 
+    h1: "A notepad that can add.",
+    g_title: "Goal: trip",
+    g_label: "Saved for the trip",
+    g_left: "{saved} of {target} · {left} to go",
+    g_done: "{target}. Goal reached.",
+    v_title: "Say it, no internet",
+    v_label: "Play a dictation example",
+    v_idle: "Tap the microphone.",
+    v_say: "“lunch twelve”",
+    v_done: "Written in the note.",
+    v_line: "lunch 12",
+    s_hint: "It reads your note. Tap a column.",
+    s_empty: "Write an expense in the note.",
+    c_shoot: "Take the photo",
+    c_scan: "Reading...",
+    c_add: "Add to the note",
+    c_again: "Added. Do it again",
+    da_on: "We will ask you every day at 21:00. On Android and Mac.",
+    da_off: "Fine, no reminders.",
+    cal_none: "Nothing due this day.",
+    cal_rent: "Rent",
+    cal_gym: "Gym",
+    cal_net: "Internet",
+    cal_pay: "Salary",
+    de1: "Friday dinner",
+    de2: "Movie tickets",
+    de3: "Trip hotel",
+    de4: "Gas",
+    de_net: "Net total",
+    sp_title: "Split the bill",
+    sp_less: "One person less",
+    sp_more: "One person more",
+    sp_people: "{n} people",
+    sp_line: "dinner 60 / {n}",
+    sp_each: "{amount} each",
+    w_add: "Add a coffee",
+    w_line: "coffee 3.20",
+    w_last: "{line}, added",
+    b_title: "Budget and CSV",
+    b_text: "Set a monthly budget, get a warning at 80%, compare with last month and export everything to CSV.",
     /* Footer */
     priv: "Privacy",
   },
@@ -234,9 +245,7 @@ const TRANSLATIONS = {
     nn_note: "No es un programa oficial de ETECSA. Tu contraseña se guarda cifrada en tu PC y solo se envía al portal de Nauta.",
 
     /* Hero */
-    h1a: "Escribe tus gastos",
-    h1b: "como los dices.",
-    sub: "NoteLink es un bloc de notas que entiende cada línea y hace las cuentas por ti. Es gratis, no pide cuenta y tus notas se quedan en tu dispositivo.",
+    sub: "Escribe tus gastos como los dices y NoteLink hace las cuentas. Es gratis, no pide cuenta y tus notas se quedan en tu dispositivo.",
     dl_any: "Descargar NoteLink",
     dl_android: "Descargar para Android",
     dl_windows: "Descargar para Windows",
@@ -247,21 +256,10 @@ const TRANSLATIONS = {
     noteLabel: "Prueba la nota de NoteLink",
     lineLabel: "Línea",
     placeholder: "escribe aquí un gasto",
-    notes: "Notas",
-    newNote: "Nueva nota",
-    tabMonth: "Diciembre",
-    tabTrip: "Viaje",
-    tabHome: "Casa",
-    finances: "Finanzas",
-    m_summary: "Resumen del mes",
-    m_scan: "Escanear nota",
-    m_debts: "Deudas",
-    m_calendar: "Calendario",
-    theme: "Tema",
     spent: "Gastos",
     income: "Ingresos",
     balance: "Balance",
-    tryit: "Esta nota funciona. Escribe en ella o agrega una de estas:",
+    tryit: "Esta nota funciona. Escribe en ella.",
     ex1: "café 3,20 x 8",
     ex2: "gasté veinte en gasolina",
     ex3: "farmacia 15 + 7",
@@ -297,11 +295,8 @@ const TRANSLATIONS = {
     d_mac_2: "La primera vez, macOS dirá que no puede verificar la app, porque todavía no tiene la firma de Apple.",
     d_mac_3: "Entra en Ajustes del Sistema, Privacidad y seguridad, y pulsa «Abrir igualmente».",
 
-    /* Summary */
-    s_title: "El mes se suma solo",
-    s_text: "NoteLink pone cada gasto en su categoría según las palabras que usas. Este resumen está leyendo la nota de arriba: cambia una línea y verás cómo se mueve.",
-    s_text2: "En la app también puedes fijar un presupuesto mensual, recibir un aviso al llegar al 80 %, comparar con el mes anterior y exportar todo a CSV.",
-    s_spent: "Gastado este mes",
+    /* Categories */
+    s_title: "¿A dónde se fue?",
     cat_food: "Comida",
     cat_groceries: "Mercado",
     cat_transport: "Transporte",
@@ -314,9 +309,8 @@ const TRANSLATIONS = {
     cat_pets: "Mascotas",
     cat_other: "Otros",
 
-    /* Scanner */
-    c_title: "Del papel a la nota, con una foto",
-    c_text: "Haz una foto de una lista escrita a mano o de un recibo. NoteLink la lee en el propio dispositivo, te deja corregirla y la convierte en una nota nueva.",
+    /* Photo */
+    c_title: "De la foto a la nota",
     c_l0: "Mercado",
     c_l1: "arroz 4,50",
     c_l2: "pollo 12",
@@ -329,29 +323,19 @@ const TRANSLATIONS = {
     c_v4: "$2,00",
     c_v5: "$21,70",
 
-    /* New in Android */
-    w_title: "En Android, anota sin abrir la app",
-    w_text: "El nuevo widget muestra lo que has gastado hoy y en el mes, y su botón abre una línea para anotar un gasto desde la pantalla de inicio.",
+    /* Widget and the rest */
+    w_hint: "Widget de Android",
+    w_title: "Anota desde la pantalla de inicio",
     w_today: "Gastado hoy",
-    w_amount: "$20,50",
-    w_month: "Este mes $121,40",
-    w_goal: "meta viaje 500",
-    w_goal_p: "$200,00 ahorrados · faltan $300,00",
-    w_new: "Lo más nuevo de las versiones 1.6, 1.5 y 1.4",
-    w6: "Dictado sin internet",
-    w6_t: "Di «almuerzo doce mil» y queda escrito. Tu voz se transcribe en tu dispositivo, en Android, Windows y Mac, y el audio no se envía a nadie.",
     w0: "Historial en línea de tiempo",
     w0_t: "Todas tus notas ordenadas por fecha. Las que eliminas se quedan en su sitio y las restauras con un toque.",
-    w1: "Metas de ahorro",
-    w1_t: "Escribe «meta viaje 500» y luego «ahorro viaje 50» en cualquier nota. La barra de la meta se llena sola.",
     w2: "Recordatorio diario",
-    w2_t: "Un aviso al día, a la hora que elijas, para que no se te olvide anotar los gastos.",
     w3: "Categorías que aprenden",
     w3_t: "Corrige una categoría una vez y NoteLink la recordará. Puedes revisar y borrar lo aprendido.",
     w4: "La moneda de tu país",
     w4_t: "La moneda automática ahora sigue a tu país, cada una aparece con su bandera y se añade el peso cubano.",
 
-    /* More */
+    /* What surrounds the note */
     x_title: "Y lo que rodea a tus gastos",
     x_clip: "Portapapeles",
     x_clip_t: "Los enlaces que copias se guardan con su título y su precio mientras la app está abierta. Si algo tiene precio, pásalo a una nota como gasto.",
@@ -359,11 +343,9 @@ const TRANSLATIONS = {
     x_cal_t: "Facturas, ingresos y suscripciones por fecha, con un recordatorio dos días antes y otro el mismo día.",
     x_debt: "Deudas",
     x_debt_t: "Quién te debe y a quién debes, con el total neto. Márcala cuando quede saldada.",
-    x_voice: "Dictado",
-    x_voice_t: "Di «almuerzo doce» y la línea queda escrita y sumada, también sin internet.",
 
     /* Themes */
-    t_title: "Cuatro temas. Pruébalos en esta página.",
+    t_title: "Cambia de tema",
     t_lila: "Lila",
     t_noche: "Noche",
     t_ambar: "Ámbar",
@@ -408,6 +390,46 @@ const TRANSLATIONS = {
     tag_pago: "Compras",
     tag_fix: "Arreglo",
 
+    h1: "Un bloc de notas que sabe sumar.",
+    g_title: "Meta: viaje",
+    g_label: "Ahorrado para el viaje",
+    g_left: "{saved} de {target} · faltan {left}",
+    g_done: "{target}. Meta cumplida.",
+    v_title: "Dilo sin internet",
+    v_label: "Ver un ejemplo de dictado",
+    v_idle: "Toca el micrófono.",
+    v_say: "«almuerzo doce»",
+    v_done: "Escrito en la nota.",
+    v_line: "almuerzo 12",
+    s_hint: "Lee tu nota. Toca una columna.",
+    s_empty: "Escribe un gasto en la nota.",
+    c_shoot: "Hacer la foto",
+    c_scan: "Leyendo...",
+    c_add: "Agregar a la nota",
+    c_again: "Agregado. Repetir",
+    da_on: "Te preguntará cada día a las 21:00. En Android y Mac.",
+    da_off: "Vale, sin avisos.",
+    cal_none: "Este día no toca nada.",
+    cal_rent: "Alquiler",
+    cal_gym: "Gimnasio",
+    cal_net: "Internet",
+    cal_pay: "Sueldo",
+    de1: "Cena del viernes",
+    de2: "Entradas del cine",
+    de3: "Hotel del viaje",
+    de4: "Gasolina",
+    de_net: "Total neto",
+    sp_title: "Divide la cuenta",
+    sp_less: "Una persona menos",
+    sp_more: "Una persona más",
+    sp_people: "{n} personas",
+    sp_line: "cena 60 entre {n}",
+    sp_each: "{amount} por persona",
+    w_add: "Anotar un café",
+    w_line: "café 3,20",
+    w_last: "{line}, anotado",
+    b_title: "Presupuesto y CSV",
+    b_text: "Fija un presupuesto mensual, recibe un aviso al llegar al 80 %, compara con el mes anterior y exporta todo a CSV.",
     /* Footer */
     priv: "Privacidad",
   },
@@ -416,7 +438,7 @@ const TRANSLATIONS = {
 /** Lines of the live note: a title, then lines the app understands. */
 const NOTE_LINES = {
   en: [
-    "December spending",
+    "{month} spending",
     "salary 2000",
     "lunch 12.50",
     "movies 2x10",
@@ -426,7 +448,7 @@ const NOTE_LINES = {
     "internet 30 (half)",
   ],
   es: [
-    "Gastos de diciembre",
+    "Gastos de {month}",
     "sueldo 2.000",
     "almuerzo 12,50",
     "cine 2x10",
@@ -471,7 +493,22 @@ export function t(key) {
 }
 
 export function getNoteLines() {
-  return NOTE_LINES[lang] || NOTE_LINES[DEFAULT_LANG];
+  const month = new Date().toLocaleDateString(lang, { month: "long" });
+  return NOTE_LINES[lang].map((line) => line.replace("{month}", month));
+}
+
+/** 1234.5 as the app writes it: "$1.234,50" in Spanish, "$1,234.50" in English. */
+export function money(amount) {
+  const digits = new Intl.NumberFormat(lang === "es" ? "es-CO" : "en-US", {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  }).format(Math.abs(amount));
+  return (amount < 0 ? "-$" : "$") + digits;
+}
+
+/** The text of `key` with its {placeholders} filled in. */
+export function fillText(key, values) {
+  return t(key).replace(/\{(\w+)\}/g, (_, name) => values[name]);
 }
 
 export function onLangChange(listener) {
