@@ -1,34 +1,34 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "notes": {
-    "es": "Dictado sin internet: dilo y queda escrito. Tu voz se transcribe en tu equipo y el audio no se envía a nadie.",
-    "en": "Dictation without internet: say it and it is written down. Your voice is transcribed on your computer and the audio is never sent to anyone."
+    "es": "Pone tu app al día con Android, donde se arregló el escáner de notas. En tu computadora el lector de fotos es el mismo de antes.",
+    "en": "Brings your app in line with Android, where the note scanner was fixed. On your computer the photo reader is the same as before."
   },
   "files": {
     "android": {
-      "path": "downloads/NoteLink-1.6.0.apk",
-      "size": 37341841,
-      "sha256": "ead63d86aefe4017981f95b7233e13faf52407ce8aa1e76e8318184656c70fec"
+      "path": "downloads/NoteLink-1.6.1.apk",
+      "size": 52206982,
+      "sha256": "4312d12b45ad3ed6a13e708398635b5220379e31445cfb7c6e93b077134c13ca"
     },
     "androidOld": {
-      "path": "downloads/NoteLink-1.6.0-android-32bits.apk",
-      "size": 30639365,
-      "sha256": "40f7b0a799eedead7479d5a4acb338efe2813a308e7b196ba9f35a073d195c78"
+      "path": "downloads/NoteLink-1.6.1-android-32bits.apk",
+      "size": 44799996,
+      "sha256": "f74a3228530816843fdefd44e86248e73fdca151206584836119c01cd2be12a6"
     },
     "windows": {
-      "path": "downloads/NoteLink-1.6.0-windows.exe",
-      "size": 12830110,
-      "sha256": "a233e5280db3c1545a9bb33e06cfe62c84bc464f9970486ab41268bea814152c"
+      "path": "downloads/NoteLink-1.6.1-windows.exe",
+      "size": 12831809,
+      "sha256": "ea0b018993b51fe853587cb2a0be2609625c893f726f957deee81ba18032eaed"
     },
     "windowsZip": {
-      "path": "downloads/NoteLink-1.6.0-windows.zip",
-      "size": 12315839,
-      "sha256": "48a1790f1032a815591e4c6ac9062c39a44a96967105a5056331229200385dea"
+      "path": "downloads/NoteLink-1.6.1-windows.zip",
+      "size": 12317421,
+      "sha256": "fa55054d64113965995f171f6dd3c61ae291a8c989f207d4d3d9ea94a2acb859"
     },
     "mac": {
-      "path": "downloads/NoteLink-1.6.0-mac.dmg",
-      "size": 26547331,
-      "sha256": "7d2e150b468106ff83adf4c06199028b364530051a8238f4ee3afd94db3b82d5"
+      "path": "downloads/NoteLink-1.6.1-mac.dmg",
+      "size": 26567394,
+      "sha256": "5e037c1b49dcafc20b594732722bfe6b5b0ade90f88b78631bd7faea3efff36c"
     }
   }
 }
