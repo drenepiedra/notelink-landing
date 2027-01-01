@@ -3,6 +3,19 @@
   "updatedAt": "2026-11-17T00:00:00.000Z",
   "posts": [
     {
+      "sha": "release-1.6.1",
+      "date": "2027-01-01T01:15:00-05:00",
+      "tag": "fix",
+      "es": {
+        "title": "NoteLink 1.6.1: el escáner vuelve a leer en Android",
+        "body": "En Android el escáner no leía ninguna foto. Ya funciona y trae un lector nuevo que entiende mejor la letra a mano, sin internet. Repasa los montos antes de crear la nota: con letra a mano alguno puede fallar. Windows y Mac pasan también a la 1.6.1, con el mismo lector de fotos de antes."
+      },
+      "en": {
+        "title": "NoteLink 1.6.1: the scanner reads again on Android",
+        "body": "On Android the scanner could not read any photo. It works now, with a new reader that understands handwriting better, without internet. Check the amounts before you create the note: with handwriting, one can be misread. Windows and Mac move to 1.6.1 too, with the same photo reader as before."
+      }
+    },
+    {
       "sha": "release-1.6.0",
       "date": "2026-12-30T13:00:00-05:00",
       "tag": "novedad",
