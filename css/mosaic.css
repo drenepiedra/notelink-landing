@@ -577,8 +577,19 @@
 .dl[data-system="android"] { background: #c9efd4; }
 .dl[data-system="mac"] { background: #e3dfd6; }
 .dl h3 { font-size: 40px; font-weight: 700; line-height: 1.05; letter-spacing: -0.05em; }
-.dl .btn-main { min-height: 56px; margin-top: auto; border-radius: 28px; }
+.dl .btn-main { min-height: 56px; border-radius: 28px; }
 .dl details { min-height: 50px; }
+.dl > .dl-apk { margin-top: auto; }
+.dl-apk .dl-meta { margin-top: 4px; }
+.dl-apk ol { margin-top: 18px; }
+
+/* The official badges; each one brings its own transparent margin. */
+.play-badge { display: block; margin-bottom: 18px; }
+.play-badge img { max-width: none; height: auto; }
+.play-badge [data-play="es"] { width: 236px; margin: -12px 0 -12px 0; }
+.play-badge [data-play="en"] { width: 272px; margin: -17px 0 -17px -17px; }
+html[lang="es"] .play-badge [data-play="en"],
+html[lang="en"] .play-badge [data-play="es"] { display: none; }
 
 /* What surrounds the note */
 .t-cal { grid-column: span 4; grid-row: span 5; background: #ffd9c7; color: var(--ink); }
@@ -765,7 +776,6 @@
 
 @media (max-width: 900px) {
   .dls { grid-template-columns: 1fr; }
-  .dl .btn-main { margin-top: 0; }
 }
 
 @media (max-width: 700px) {
